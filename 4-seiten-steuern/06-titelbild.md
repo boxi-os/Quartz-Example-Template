@@ -31,7 +31,7 @@ mit `image: cover`, dass sie dieses Feld lesen; die Galerie unter
 
 Im Vault unter `assets/covers/`, wie alle Medien dieser Website: Dort versioniert sie das [[7-nachschlagen/01-glossar#git|git]] des
 Vaults, und dort findet Obsidian sie beim Schreiben. Die vierzehn Bilder sind erzeugt, nicht
-gezeichnet — ein Skript im [[7-nachschlagen/01-glossar#Repository|Repository]] von QuartzControl schreibt sie.
+gezeichnet — ein Skript schreibt sie.
 
 Die Farben sind absichtlich eng beieinander: gleiches Helligkeitsband, wenig Sättigung, um das Navy
 und das Sienna der Palette herum. Vierzehn volle Farben wären das Lauteste auf einer Website, deren

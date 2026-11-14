@@ -29,7 +29,7 @@ fonts [[en/7-reference/01-glossary#Plugin|plugin]] off; with that, neither of th
 
 ## The finding behind it
 
-Until 2026-09-06, when a font file was imported QuartzControl, QuartzHub's predecessor, created a `@font-face` rule **without
+Until 2026-09-06, importing a font file created a `@font-face` rule **without
 `font-weight` and without `font-style`**. With a variable font that meant: the browser treats it as
 weight 400 and distorts every bold cut itself instead of using the axis that ships with it. With two
 cuts of the same family the second displaced the first — exactly the case of the upright and italic

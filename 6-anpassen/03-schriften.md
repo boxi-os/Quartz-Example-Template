@@ -30,7 +30,7 @@ Schriften-Plugin ab; damit läuft keiner der beiden Google-Wege.
 
 ## Der Fund dahinter
 
-Bis zum 06.09.2026 legte QuartzControl, der Vorgänger von QuartzHub, beim Import einer Schriftdatei eine `@font-face`-Regel **ohne
+Bis zum 06.09.2026 legte der Import einer Schriftdatei eine `@font-face`-Regel **ohne
 `font-weight` und ohne `font-style`** an. Bei einer Variable Font hieß das: Der Browser behandelt
 sie als Gewicht 400 und verzerrt jeden fetten Schnitt selbst, statt die mitgelieferte Achse zu
 nutzen. Bei zwei Schnitten derselben Familie verdrängte der zweite den ersten — genau der Fall des

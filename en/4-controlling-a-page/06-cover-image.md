@@ -30,7 +30,7 @@ the chapter page, fourteen images in all. The bases *All views* and *Formatting 
 
 In the vault under `assets/covers/`, like all media of this site: there the vault's [[en/7-reference/01-glossary#git|git]] versions
 them, and there Obsidian finds them while writing. The fourteen images are generated, not drawn —
-a script in QuartzControl's [[en/7-reference/01-glossary#Repository|repository]] writes them.
+a script writes them.
 
 The colours are deliberately close together: the same band of brightness, little saturation,
 around the navy and the sienna of the palette. Fourteen full colours would be the loudest thing on
