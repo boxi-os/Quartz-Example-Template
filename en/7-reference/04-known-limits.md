@@ -9,8 +9,8 @@ translationKey: nachschlagen/bekannte-grenzen
 ---
 
 Everything here was measured on the built site, not assumed. Most points are limits of Quartz or
-of a [[en/7-reference/01-glossary#Plugin|plugin]] that a template cannot fix, only work around; a few are limits of QuartzControl, and
-those are reported. The linked page has the details in each case.
+of a [[en/7-reference/01-glossary#Plugin|plugin]] that a template cannot fix, only work around; a few are limits of
+QuartzHub. The linked page has the details in each case.
 
 ## When writing
 
@@ -47,12 +47,12 @@ those are reported. The linked page has the details in each case.
 | Quartz renders no skip link; by keyboard the way to the text costs one tab stop per tree row | the styling for it lies ready | [[en/6-adapting/06-accessibility\|6.6 – Accessibility]] |
 | A page's date does not come from [[en/7-reference/01-glossary#git\|git]] because `content/` is a [[en/7-reference/01-glossary#Symlink\|symlink]] — a bug in the plugin | date in the frontmatter | [[en/4-controlling-a-page/01-title-description-date\|4.1 – Title, description, date]] |
 
-## In QuartzControl
+## In QuartzHub
 
 | Limit | Instead | Where |
 | --- | --- | --- |
 | The part Translations does not reach the components' headings | — | [[en/6-adapting/08-the-template-package\|6.8 – The template package]] |
 | [[en/7-reference/01-glossary#Snapshot\|Snapshots]] do not contain the content when `content/` is a symlink | the [[en/7-reference/01-glossary#Vault\|vault]] backs itself up through its own git | [[en/1-getting-started/03-from-note-to-website\|1.3 – From note to website]] |
-| QuartzControl writes `@font-face` rules without a `unicode-range` | the template replaces the generated block | [[en/6-adapting/03-typefaces\|6.3 – Typefaces]] |
+| QuartzHub writes `@font-face` rules without a `unicode-range` | the template replaces the generated block | [[en/6-adapting/03-typefaces\|6.3 – Typefaces]] |
 | In the [[en/7-reference/01-glossary#Frame\|frame]] editor a value may not contain a comma, and lengths stand as numbers, not as variables | `calc()` without a comma; numbers | [[en/6-adapting/05-page-grids\|6.5 – Page grids]] |
-| Three blocks in `custom.scss` are rewritten by QuartzControl on every save | your own rules outside the markers or in a file of your own | [[en/6-adapting/01-changing-something\|6.1 – Changing something]] |
+| Three blocks in `custom.scss` are rewritten by QuartzHub on every save | your own rules outside the markers or in a file of your own | [[en/6-adapting/01-changing-something\|6.1 – Changing something]] |

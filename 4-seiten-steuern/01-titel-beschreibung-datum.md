@@ -35,7 +35,7 @@ Das Format folgt der Sprache der Seite: Auf einer englischen Seite steht ein eng
 ### Woher das Datum kommt, wenn keines dasteht
 
 Quartz fragt der Reihe nach: das [[7-nachschlagen/01-glossar#Frontmatter|Frontmatter]], dann [[7-nachschlagen/01-glossar#git|git]], dann das Dateisystem. Eingestellt wird die
-Reihenfolge beim [[7-nachschlagen/01-glossar#Plugin|Plugin]] *Created modified date*, in QuartzControl unter *Plugins*. Diese Vorlage
+Reihenfolge beim [[7-nachschlagen/01-glossar#Plugin|Plugin]] *Created modified date*, in QuartzHub unter *Plugins*. Diese Vorlage
 lässt git aus — `frontmatter → filesystem` — und das hat einen gemessenen Grund.
 
 > [!warning] Ein Symlink nimmt Quartz die git-Daten

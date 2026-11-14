@@ -8,7 +8,7 @@ translationKey: anpassen/variablen
 ---
 
 **Neither this template's colours nor its measures live in the [[en/7-reference/01-glossary#Stylesheet|stylesheets]]; both come from 70
-variables.** That is not cosmetics: after the import they stay editable in QuartzControl under *Styles →
+variables.** That is not cosmetics: after applying the template they stay editable in QuartzHub under *Styles →
 Variables*, a value in [[en/7-reference/01-glossary#CSS and SCSS|SCSS]] does not.
 
 ## The six with the widest reach
@@ -46,7 +46,7 @@ Four groups among them are younger than the rest and deserve a sentence each:
   each. They mean **status**, not palette: a `warning` that follows the accent colour is no longer
   a `warning`. And they are **measured, not chosen** — eleven of Quartz's twelve callout colours
   fail AA on a light ground. Every title colour holds 4.5:1 on the ground *and* on the tinted
-  surface of its own box. Whoever changes one here can put it below that threshold, and QuartzControl
+  surface of its own box. Whoever changes one here can put it below that threshold, and QuartzHub
   says nothing about it.
 - **Two for the scrim** behind every drawer (`--tpl-backdrop`, `--tpl-backdrop-blur`): dimming and
   blur, the same value for the navigation and the explorer.
@@ -54,7 +54,7 @@ Four groups among them are younger than the rest and deserve a sentence each:
 - **Four surfaces** (`--tpl-col-left-bg`, `--tpl-col-right-bg`, `--tpl-header-bg`,
   `--tpl-footer-bg`): the side columns become strips from the header down to the footer, header
   and footer reach across the full width of the window. The default is the page ground, so they
-  only show once you change them. As with the callout colours, QuartzControl does not check the
+  only show once you change them. As with the callout colours, QuartzHub does not check the
   contrast on them.
 
 ## The side columns: staying put or scrolling along
@@ -126,7 +126,7 @@ What has to be shared are the **values** — and they are: `--tpl-tracking-label
 readable where they take effect.
 
 > [!note] A shared file would not be straightforward here anyway
-> Sass solves this with partials (`_shared.scss`). QuartzControl does not allow a filename with a leading
+> Sass solves this with partials (`_shared.scss`). QuartzHub does not allow a filename with a leading
 > underscore, and a file without one would sit in the list under *Styles → Custom [[en/7-reference/01-glossary#CSS and SCSS|CSS]]* as a
 > stylesheet that emits nothing.
 
@@ -139,7 +139,7 @@ change the base gap has to look for it in many places.
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 49 variables are read by the section `base` in `foundation.scss`, `layout.scss` and `content.scss`. They can be changed in QuartzControl under *Styles → Variables* — without a line of CSS.
+These 49 variables are read by the section `base` in `foundation.scss`, `layout.scss` and `content.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |

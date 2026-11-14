@@ -15,7 +15,7 @@ you are in the right place. If you know Quartz, skim it and carry on at
 
 1. [[en/1-getting-started/01-what-this-template-is|1.1 – What this template is]] — the idea behind
    it and the three decisions everything follows from.
-2. [[en/1-getting-started/02-the-tools|1.2 – The tools]] — Obsidian, Quartz, QuartzControl and [[en/7-reference/01-glossary#git|git]]:
+2. [[en/1-getting-started/02-the-tools|1.2 – The tools]] — Obsidian, Quartz, QuartzHub and [[en/7-reference/01-glossary#git|git]]:
    what each of them does and how they fit together.
 3. [[en/1-getting-started/03-from-note-to-website|1.3 – From note to website]] — the way a change
    travels from typing to the published page.

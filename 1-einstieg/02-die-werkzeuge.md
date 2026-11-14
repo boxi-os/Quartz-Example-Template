@@ -1,6 +1,6 @@
 ---
 title: 1.2 – Die Werkzeuge
-description: Obsidian, Quartz, QuartzControl und git — vier Programme, jedes mit einer Aufgabe, und wie sie zusammenhängen.
+description: Obsidian, Quartz, QuartzHub und git — vier Programme, jedes mit einer Aufgabe, und wie sie zusammenhängen.
 section: 1 – Einstieg
 tags:
   - einstieg
@@ -8,7 +8,7 @@ translationKey: einstieg/die-werkzeuge
 ---
 
 Wer diese Vorlage benutzt, hat mit vier Programmen zu tun. Man muss nicht alle vier bedienen
-können — QuartzControl nimmt einem zwei davon ab —, aber man sollte wissen, was jedes tut.
+können — QuartzHub nimmt einem zwei davon ab —, aber man sollte wissen, was jedes tut.
 
 ## Obsidian — hier wird geschrieben
 
@@ -31,17 +31,17 @@ Quartz besteht aus **Plugins** — [[7-nachschlagen/01-glossar#Baustein|Baustein
 Datei. Welche Plugins es gibt und wie sie eingestellt sind, steht in einer Konfigurationsdatei
 namens `quartz.config.yaml` im Projekt.
 
-## QuartzControl — hier wird bedient
+## QuartzHub — hier wird bedient
 
-QuartzControl ist die Oberfläche für Quartz. Ohne sie bedient man Quartz über die Kommandozeile
-und bearbeitet die Konfiguration im Texteditor; mit ihr klickt man. QuartzControl legt Projekte an,
+QuartzHub ist die Oberfläche für Quartz, eine App für den Mac. Ohne sie bedient man Quartz über die Kommandozeile
+und bearbeitet die Konfiguration im Texteditor; mit ihr klickt man. QuartzHub legt Projekte an,
 verknüpft den Inhalt mit einem Vault, installiert Plugins, ändert Farben und Schriften, baut
 Seitenraster in einem Editor, startet die Vorschau, baut die Website und veröffentlicht sie. Ein
-**Projekt** ist dabei ein Ordner mit einer Quartz-Installation; QuartzControl kann mehrere davon
+**Projekt** ist dabei ein Ordner mit einer Quartz-Installation; QuartzHub kann mehrere davon
 verwalten.
 
-Diese Vorlage ist mit QuartzControl gebaut und für QuartzControl gemacht: Alles, was sie
-einstellt, ist in QuartzControl sichtbar und änderbar.
+Diese Vorlage ist mit QuartzHub gebaut und für QuartzHub gemacht: Alles, was sie
+einstellt, ist in QuartzHub sichtbar und änderbar.
 
 ## git — hier wird die Geschichte geführt
 
@@ -51,7 +51,7 @@ wiederherstellen und zwei Stände vergleichen. So ein Vergleich heißt **Diff** 
 Zeile, was sich geändert hat. Ein Ordner, dessen Geschichte git führt, heißt **Repository**.
 
 Man muss git nicht bedienen können, um diese Vorlage zu benutzen. Es kommt trotzdem an drei
-Stellen vor: QuartzControl braucht es für neue Projekte, für Plugins aus einer git-Quelle und für
+Stellen vor: QuartzHub braucht es für neue Projekte, für Plugins aus einer git-Quelle und für
 seine [[7-nachschlagen/01-glossar#Snapshot|Snapshots]] — und nimmt das git des Rechners oder bringt ein eigenes mit. Das Datum einer Seite
 kann Quartz aus git lesen (hier nicht; warum, steht unter
 [[4-seiten-steuern/01-titel-beschreibung-datum|4.1 – Titel, Beschreibung, Datum]]). Und wer seine
@@ -62,11 +62,11 @@ Website über ein git-Repository veröffentlicht, etwa bei GitHub Pages, schickt
 ```
 Obsidian ─schreibt─▶ Vault ◀─Symlink─ Projekt ─Quartz baut─▶ Website ─▶ Webspace
                                          ▲                       ▲
-                                         └───── QuartzControl ───┘
+                                         └─────── QuartzHub ─────┘
 ```
 
 Der Vault ist die Quelle. Das Projekt zeigt mit einem **[[7-nachschlagen/01-glossar#Symlink|Symlink]]** darauf — einer Verknüpfung im
 Dateisystem, die einen Ordner an einer zweiten Stelle erscheinen lässt, ohne ihn zu kopieren.
-Quartz liest den Inhalt durch diesen Link, baut daraus die Website, und QuartzControl steuert
+Quartz liest den Inhalt durch diesen Link, baut daraus die Website, und QuartzHub steuert
 beides. Wie das im Einzelnen abläuft:
 [[1-einstieg/03-von-der-notiz-zur-website|1.3 – Von der Notiz zur Website]].

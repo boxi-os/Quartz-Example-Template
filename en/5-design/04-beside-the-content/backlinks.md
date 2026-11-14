@@ -53,7 +53,7 @@ That is a word from the tool, not from the language.
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 11 variables are read by the section `aside-backlinks` in `components-note.scss`. They can be changed in QuartzControl under *Styles → Variables* — without a line of CSS.
+These 11 variables are read by the section `aside-backlinks` in `components-note.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |

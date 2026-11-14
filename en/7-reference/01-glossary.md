@@ -48,7 +48,7 @@ tablet) and 900 px (tablet to smartphone). → [[en/6-adapting/05-page-grids|6.5
 ### Build
 
 The process in which Quartz produces the finished site from the notes: read Markdown, apply
-plugins, write HTML files into the output folder `public/`. In QuartzControl under
+plugins, write HTML files into the output folder `public/`. In QuartzHub under
 *Preview & Build*. → [[en/1-getting-started/03-from-note-to-website|1.3 – From note to website]]
 
 ### Callout
@@ -77,7 +77,7 @@ of the template is set and measured for both schemes. →
 ### Component
 
 A part of the page with a job of its own — the explorer, the search, the table of contents —,
-each built by a plugin. QuartzControl's layout editor calls them building blocks. →
+each built by a plugin. QuartzHub lists them under *Layout → Components*. →
 [[en/5-design/index|5 – The design]]
 
 ### CSS and SCSS
@@ -89,7 +89,7 @@ time. Quartz and this template write SCSS. →
 
 ### Dev server
 
-A small web server on your own machine that QuartzControl starts under *Preview & Build*. It
+A small web server on your own machine that QuartzHub starts under *Preview & Build*. It
 rebuilds the site on every change and shows it at `localhost:8080` — visible only to you. →
 [[en/1-getting-started/03-from-note-to-website|1.3 – From note to website]]
 
@@ -118,7 +118,7 @@ The folder tree of all pages in the left column. It sorts by the pages' titles, 
 
 The page grid: which areas a page has, where they lie, how wide they are — per screen width.
 Quartz brings three fixed ones; this template builds three of its own (`editorial`, `index`,
-`drawing`) in QuartzControl's frame editor. → [[en/6-adapting/05-page-grids|6.5 – Page grids]]
+`drawing`) in QuartzHub under *Layout → Frames*. → [[en/6-adapting/05-page-grids|6.5 – Page grids]]
 
 ### Frame box
 
@@ -134,7 +134,7 @@ page stand: title, description, tags, date. Obsidian calls it “Properties”. 
 ### git
 
 A program that records the history of files: every saved state, with date and description. You do
-not have to operate it for this template; QuartzControl brings it along. →
+not have to operate it for this template; QuartzHub brings it along. →
 [[en/1-getting-started/02-the-tools|1.2 – The tools]]
 
 ### Graph
@@ -163,7 +163,7 @@ for normal text, 3:1 for large type. This template measures 93 pairs on every ru
 ### Layout
 
 Which component appears at which place of the page — header, left and right column, before and
-after the content, footer —, per page type. In QuartzControl under *Layout*. →
+after the content, footer —, per page type. In QuartzHub under *Layout*. →
 [[en/1-getting-started/04-how-a-page-is-built|1.4 – How a page is built]]
 
 ### Layout box
@@ -202,19 +202,19 @@ individually on import. → [[en/6-adapting/08-the-template-package|6.8 – The 
 ### Plugin
 
 A building block of Quartz with one job: one builds the explorer, one the search, one reads the
-date. Quartz brings many along; more come from the marketplace in QuartzControl. Obsidian has
+date. Quartz brings many along; more come from the marketplace in QuartzHub. Obsidian has
 plugins of its own that have nothing to do with Quartz's. →
 [[en/1-getting-started/02-the-tools|1.2 – The tools]]
 
 ### Project
 
-A folder with a Quartz installation, its configuration and the content. QuartzControl manages
+A folder with a Quartz installation, its configuration and the content. QuartzHub manages
 several of them. → [[en/1-getting-started/02-the-tools|1.2 – The tools]]
 
 ### Publishing
 
 Bringing the built site to its destination: a folder, a server, a git repository. In
-QuartzControl under *Publish*. →
+QuartzHub under *Publish*. →
 [[en/1-getting-started/03-from-note-to-website|1.3 – From note to website]]
 
 ### Quartz
@@ -222,9 +222,9 @@ QuartzControl under *Publish*. →
 The static site generator that builds a website from Markdown notes and understands Obsidian's
 notation. → [[en/1-getting-started/02-the-tools|1.2 – The tools]]
 
-### QuartzControl
+### QuartzHub
 
-The app with which you operate Quartz: projects, plugins, colours, typefaces, layout, preview,
+The Mac app with which you operate Quartz: projects, plugins, colours, typefaces, layout, preview,
 build, publishing. This template is made for it. →
 [[en/1-getting-started/02-the-tools|1.2 – The tools]]
 
@@ -241,7 +241,7 @@ hyphens. → [[en/2-formatting/04-links/wikilinks|Wikilinks]]
 
 ### Snapshot
 
-A backup of the project that QuartzControl takes before larger interventions — before an import,
+A backup of the project that QuartzHub takes before larger interventions — before an import,
 an update, a plugin change — and that you can return to. The content is not included when
 `content/` is a symlink. →
 [[en/1-getting-started/03-from-note-to-website|1.3 – From note to website]]
@@ -271,14 +271,14 @@ every tag with all the notes that carry it. → [[en/5-design/02-above-the-conte
 
 ### Template
 
-A design for QuartzControl, packed into a `.qtpl` file that you import into a project. This site
+A design for QuartzHub, packed into a `.qtpl` file that you apply to a project. This site
 is the handbook of the template *Example*. →
 [[en/1-getting-started/01-what-this-template-is|1.1 – What this template is]]
 
 ### Token
 
 A named variable the design is made of — `--tpl-space-md` for the base spacing, `--tpl-radius-md`
-for the corners. Change the token and every place that reads it changes. In QuartzControl they are
+for the corners. Change the token and every place that reads it changes. In QuartzHub they are
 simply called *variables*. → [[en/6-adapting/04-variables|6.4 – Variables]]
 
 ### Unlisted
@@ -289,7 +289,7 @@ A page with `unlisted: true`: built and reachable through its address, but in no
 ### Variable
 
 A named value that stylesheets read instead of containing it themselves — `--tpl-space-md`, say.
-That is what the tokens are called in QuartzControl under *Styles → Variables*, where you change
+That is what the tokens are called in QuartzHub under *Styles → Variables*, where you change
 them. → [[en/6-adapting/04-variables|6.4 – Variables]]
 
 ### Vault

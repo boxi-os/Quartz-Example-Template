@@ -17,8 +17,8 @@ mit allen sechs Ebenen und eine Seitenleiste, die länger wird als das Fenster.
 
 ## Die Teile einer Seite
 
-Am Desktop hat eine Seite drei Spalten, auf dem Tablet zwei, am Smartphone eine. Die Namen in der
-Tabelle sind die, die auch QuartzControl im Layout-Editor benutzt.
+Am Desktop hat eine Seite drei Spalten, auf dem Tablet zwei, am Smartphone eine. In Klammern steht
+jeweils der Name, unter dem Quartz den Ort in seiner Konfiguration führt.
 
 | Teil | Wo | Was darin steht |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ auszudrücken sind: Quartz kennt unter dem Text genau eine Stelle, und alles, wa
 untereinander.
 
 Welcher Teil wo liegt, entscheidet das Seitenraster, in Quartz **[[7-nachschlagen/01-glossar#Frame|Frame]]** genannt — dazu gleich
-mehr. Was in jedem Teil steht, entscheidet das Layout, in QuartzControl unter *Layout*. Wie jeder
+mehr. Was in jedem Teil steht, entscheidet das Layout, in QuartzHub unter *Layout*. Wie jeder
 Teil aussieht und warum, ist Kapitel [[5-gestaltung/index|5 – Die Gestaltung]].
 
 Eine Zeichnung davon:

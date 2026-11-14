@@ -18,11 +18,11 @@ all three into pages — each through a [[en/7-reference/01-glossary#Plugin|plug
 
 ## What they have in common
 
-All three become **page types of their own**. That means: they get a row of their own in the
-layout editor of QuartzControl and can use a page grid of their own — a [[en/7-reference/01-glossary#Canvas|canvas]] needs the full width, a
+All three become **page types of their own**. That means: in QuartzHub you pick each of them under
+*Layout → Components*, and they can use a page grid of their own — a [[en/7-reference/01-glossary#Canvas|canvas]] needs the full width, a
 [[en/7-reference/01-glossary#Base|bases]] table does not.
 
-All three are also **files, not texts**. They are edited in Obsidian, not in the editor of QuartzControl.
+All three are also **files, not texts**. They are edited in Obsidian, not in QuartzHub.
 The vault is therefore the right place for them.
 
 ## What sets them apart

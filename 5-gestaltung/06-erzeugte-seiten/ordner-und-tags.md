@@ -57,7 +57,7 @@ Der Titel ist der Tag-Name als reiner Text. Diese Vorlage stellt ihm ein Rautenz
 <!-- QuartzControl:variables:start -->
 ## Welche Variablen hier greifen
 
-Diese 14 Variablen liest der Abschnitt `page-listing` in `pages.scss`. Ändern lassen sie sich in QuartzControl unter *Stile → Variablen* — ohne eine Zeile CSS.
+Diese 14 Variablen liest der Abschnitt `page-listing` in `pages.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |

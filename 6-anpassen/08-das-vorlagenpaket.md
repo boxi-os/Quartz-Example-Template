@@ -7,10 +7,10 @@ tags:
 translationKey: anpassen/das-vorlagenpaket
 ---
 
-Eine Vorlage reist als eine Datei mit der Endung `.qtpl`. QuartzControl schreibt sie unter
-*Vorlagen* aus einem Projekt heraus (Export) und liest sie in ein anderes hinein (Import). Die
+Eine Vorlage reist als eine Datei mit der Endung `.qtpl`. QuartzHub erstellt sie unter
+*Vorlagen* aus einem Projekt (*Vorlage erstellen*) und wendet sie auf ein anderes an (*Vorlage anwenden*). Die
 Datei ist ein Archiv, in dem zwölf **Bausteine** liegen können — jeder ein abgegrenzter Teil dessen,
-was ein Projekt ausmacht. Beim Import wählt man aus, welche davon man übernimmt.
+was ein Projekt ausmacht. Beim Anwenden wählt man aus, welche davon man übernimmt.
 
 ## Die Bausteine
 
@@ -64,13 +64,13 @@ Vorlage, die sich selbst erklärt; diese hier tut das über den Vault.
 
 > [!warning] Der Baustein Übersetzungen ändert keine Komponenten-Überschriften
 > „Backlinks“, „Graphansicht“, „Zuletzt bearbeitete Seiten“ kommen aus den Plugins selbst, die
-> ihre Sprachdateien mitbringen. Was man in QuartzControl unter *Konfiguration → Übersetzungen*
+> ihre Sprachdateien mitbringen. Was man in QuartzHub unter *Konfiguration → Übersetzungen*
 > ändert, erreicht alles, was der Quartz-Kern beschriftet — die Komponenten-Überschriften nicht.
 > Gemessen an der gebauten Seite: Alle drei blieben nach der Änderung stehen. Der Mechanismus ist
 > richtig, seine Reichweite kleiner, als man erwartet.
 
 ## Die Vorlage selbst weitergeben
 
-Wer diese Vorlage verändert hat und das Ergebnis weitergeben will, exportiert unter *Vorlagen* ein
-neues Paket — mit den Bausteinen, die sich geändert haben. Der Empfänger importiert es in sein
-Projekt und wählt dieselben Bausteine. Was er dabei überschreibt, sagt ihm QuartzControl vorher.
+Wer diese Vorlage verändert hat und das Ergebnis weitergeben will, erstellt unter *Vorlagen* ein
+neues Paket — mit den Bausteinen, die sich geändert haben. Der Empfänger wendet es auf sein
+Projekt an und wählt dieselben Bausteine. Was er dabei überschreibt, sagt ihm QuartzHub vorher.

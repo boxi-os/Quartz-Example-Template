@@ -108,7 +108,7 @@ Surface **and** a bar on the left. A tint alone is too weak on a block that is t
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 22 variables are read by the section `body-code` in `content.scss`. They can be changed in QuartzControl under *Styles → Variables* — without a line of CSS.
+These 22 variables are read by the section `body-code` in `content.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |

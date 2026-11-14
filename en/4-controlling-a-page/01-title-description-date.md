@@ -35,7 +35,7 @@ format follows the language of the page: an English page shows an English date.
 ### Where the date comes from when none is given
 
 Quartz asks in turn: the [[en/7-reference/01-glossary#Frontmatter|frontmatter]], then [[en/7-reference/01-glossary#git|git]], then the file system. The order is set on the
-[[en/7-reference/01-glossary#Plugin|plugin]] *Created modified date*, in QuartzControl under *Plugins*. This template leaves git out —
+[[en/7-reference/01-glossary#Plugin|plugin]] *Created modified date*, in QuartzHub under *Plugins*. This template leaves git out —
 `frontmatter → filesystem` — and that has a measured reason.
 
 > [!warning] A symlink takes Quartz's git dates away

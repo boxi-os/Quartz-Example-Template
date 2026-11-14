@@ -31,7 +31,7 @@ zeigt sie als Tabelle, Liste, Kacheln, Board oder Galerie. Die Datei endet auf `
 
 ### Baustein
 
-Das Wort hat in QuartzControl zwei Bedeutungen. Im Layout-Editor ist ein Baustein eine
+Das Wort hat hier zwei Bedeutungen. Im Layout ist ein Baustein eine
 *Komponente* — Suche, Inhaltsverzeichnis, Explorer —, die man an einen Ort der Seite setzt. In einem
 Vorlagenpaket ist ein Baustein ein *Teil des Pakets* — Farben, Stylesheets, Plugins —, den man
 einzeln übernehmen kann. → [[6-anpassen/08-das-vorlagenpaket|6.8 – Das Vorlagenpaket]]
@@ -49,7 +49,7 @@ Formatierung › 2.5 Callouts › Grundform“. → [[5-gestaltung/02-ueber-dem-
 ### Build
 
 Der Vorgang, in dem Quartz aus den Notizen die fertige Website erzeugt: Markdown lesen, Plugins
-anwenden, HTML-Dateien in den Ausgabeordner `public/` schreiben. In QuartzControl unter
+anwenden, HTML-Dateien in den Ausgabeordner `public/` schreiben. In QuartzHub unter
 *Vorschau & Build*. → [[1-einstieg/03-von-der-notiz-zur-website|1.3 – Von der Notiz zur Website]]
 
 ### Callout
@@ -78,7 +78,7 @@ Bauen zu CSS übersetzt wird. Quartz und diese Vorlage schreiben SCSS. →
 
 ### Dev-Server
 
-Ein kleiner Webserver auf dem eigenen Rechner, den QuartzControl unter *Vorschau & Build* startet.
+Ein kleiner Webserver auf dem eigenen Rechner, den QuartzHub unter *Vorschau & Build* startet.
 Er baut die Website bei jeder Änderung neu und zeigt sie unter `localhost:8080` — nur für einen
 selbst sichtbar. → [[1-einstieg/03-von-der-notiz-zur-website|1.3 – Von der Notiz zur Website]]
 
@@ -113,7 +113,7 @@ jede Farbe der Vorlage ist für beide Schemata gesetzt und gemessen. →
 
 Das Seitenraster: welche Bereiche eine Seite hat, wo sie liegen, wie breit sie sind — je
 Bildschirmbreite. Quartz bringt drei feste mit; diese Vorlage baut drei eigene (`editorial`,
-`index`, `drawing`) im Frame-Editor von QuartzControl. → [[6-anpassen/05-seitenraster|6.5 – Seitenraster]]
+`index`, `drawing`) in QuartzHub unter *Layout → Frames*. → [[6-anpassen/05-seitenraster|6.5 – Seitenraster]]
 
 ### Frame-Box
 
@@ -129,7 +129,7 @@ stehen: Titel, Beschreibung, Tags, Datum. Obsidian nennt ihn „Eigenschaften“
 ### git
 
 Ein Programm, das die Geschichte von Dateien aufzeichnet: jeden gespeicherten Stand, mit Datum und
-Beschreibung. Man muss es für diese Vorlage nicht bedienen können; QuartzControl bringt es mit. →
+Beschreibung. Man muss es für diese Vorlage nicht bedienen können; QuartzHub bringt es mit. →
 [[1-einstieg/02-die-werkzeuge|1.2 – Die Werkzeuge]]
 
 ### Graph
@@ -158,7 +158,7 @@ Lauf. → [[6-anpassen/02-farben-und-kontrast|6.2 – Farben und Kontrast]]
 ### Layout
 
 Welche Komponente an welchem Ort der Seite erscheint — Kopfbereich, linke und rechte Spalte, vor und
-nach dem Inhalt, Fußzeile —, je Seitentyp. In QuartzControl unter *Layout*. →
+nach dem Inhalt, Fußzeile —, je Seitentyp. In QuartzHub unter *Layout*. →
 [[1-einstieg/04-so-ist-eine-seite-aufgebaut|1.4 – So ist eine Seite aufgebaut]]
 
 ### Layout-Box
@@ -193,13 +193,13 @@ Das Programm, in dem die Notizen geschrieben werden. Es speichert Markdown-Datei
 ### Plugin
 
 Ein Baustein von Quartz mit einer Aufgabe: einer baut den Explorer, einer die Suche, einer liest
-das Datum. Quartz bringt viele mit; weitere kommen aus dem Marktplatz in QuartzControl. Obsidian
+das Datum. Quartz bringt viele mit; weitere kommen aus dem Marktplatz in QuartzHub. Obsidian
 hat eigene Plugins, die nichts mit denen von Quartz zu tun haben. →
 [[1-einstieg/02-die-werkzeuge|1.2 – Die Werkzeuge]]
 
 ### Projekt
 
-Ein Ordner mit einer Quartz-Installation, seiner Konfiguration und dem Inhalt. QuartzControl
+Ein Ordner mit einer Quartz-Installation, seiner Konfiguration und dem Inhalt. QuartzHub
 verwaltet mehrere davon. → [[1-einstieg/02-die-werkzeuge|1.2 – Die Werkzeuge]]
 
 ### Quartz
@@ -207,9 +207,9 @@ verwaltet mehrere davon. → [[1-einstieg/02-die-werkzeuge|1.2 – Die Werkzeuge
 Der Static-Site-Generator, der aus Markdown-Notizen eine Website baut und Obsidians Schreibweise
 versteht. → [[1-einstieg/02-die-werkzeuge|1.2 – Die Werkzeuge]]
 
-### QuartzControl
+### QuartzHub
 
-Die App, mit der man Quartz bedient: Projekte, Plugins, Farben, Schriften, Layout, Vorschau,
+Die Mac-App, mit der man Quartz bedient: Projekte, Plugins, Farben, Schriften, Layout, Vorschau,
 Build, Veröffentlichung. Diese Vorlage ist für sie gemacht. →
 [[1-einstieg/02-die-werkzeuge|1.2 – Die Werkzeuge]]
 
@@ -231,7 +231,7 @@ werden Bindestriche. → [[2-formatierung/04-links/wikilinks|Wikilinks]]
 
 ### Snapshot
 
-Eine Sicherung des Projekts, die QuartzControl vor größeren Eingriffen anlegt — vor einem Import,
+Eine Sicherung des Projekts, die QuartzHub vor größeren Eingriffen anlegt — vor einem Import,
 einem Update, einem Plugin-Wechsel — und zu der man zurückkehren kann. Der Inhalt ist nicht
 enthalten, wenn `content/` ein Symlink ist. →
 [[1-einstieg/03-von-der-notiz-zur-website|1.3 – Von der Notiz zur Website]]
@@ -263,7 +263,7 @@ Seite mit allen Notizen, die es tragen. → [[5-gestaltung/02-ueber-dem-inhalt/t
 
 Eine benannte Variable, aus der die Gestaltung besteht — `--tpl-space-md` für den Grundabstand,
 `--tpl-radius-md` für die Ecken. Ändert man das Token, ändert sich jede Stelle, die es liest. In
-QuartzControl heißen sie schlicht *Variablen*. → [[6-anpassen/04-variablen|6.4 – Variablen]]
+QuartzHub heißen sie schlicht *Variablen*. → [[6-anpassen/04-variablen|6.4 – Variablen]]
 
 ### Ungelistet
 
@@ -273,7 +273,7 @@ Eine Seite mit `unlisted: true`: gebaut und über ihre Adresse erreichbar, aber 
 ### Variable
 
 Ein benannter Wert, den Stylesheets lesen statt ihn selbst zu enthalten — `--tpl-space-md` etwa.
-So heißen die Tokens in QuartzControl unter *Stile → Variablen*, wo man sie ändert. →
+So heißen die Tokens in QuartzHub unter *Stile → Variablen*, wo man sie ändert. →
 [[6-anpassen/04-variablen|6.4 – Variablen]]
 
 ### Vault
@@ -284,13 +284,13 @@ Obsidians Wort für den Ordner, in dem die Notizen liegen. Diese Website hat ein
 ### Veröffentlichen
 
 Die gebaute Website an ihr Ziel bringen: einen Ordner, einen Server, ein git-Repository. In
-QuartzControl unter *Veröffentlichen*. →
+QuartzHub unter *Veröffentlichen*. →
 [[1-einstieg/03-von-der-notiz-zur-website|1.3 – Von der Notiz zur Website]]
 
 ### Vorlage
 
-Eine Gestaltung für QuartzControl, verpackt in einer `.qtpl`-Datei, die man in ein Projekt
-importiert. Diese Website ist das Handbuch der Vorlage *Example*. →
+Eine Gestaltung für QuartzHub, verpackt in einer `.qtpl`-Datei, die man auf ein Projekt
+anwendet. Diese Website ist das Handbuch der Vorlage *Example*. →
 [[1-einstieg/01-was-diese-vorlage-ist|1.1 – Was diese Vorlage ist]]
 
 ### WCAG

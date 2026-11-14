@@ -81,7 +81,7 @@ rund 680 px übrig.
 <!-- QuartzControl:variables:start -->
 ## Welche Variablen hier greifen
 
-Diese 27 Variablen liest der Abschnitt `nav-navigations` in `plugin-navigations.scss`. Ändern lassen sie sich in QuartzControl unter *Stile → Variablen* — ohne eine Zeile CSS.
+Diese 27 Variablen liest der Abschnitt `nav-navigations` in `plugin-navigations.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |

@@ -60,7 +60,7 @@ Bei `prefers-reduced-transparency` wird die durchscheinende Fläche durch eine d
 <!-- QuartzControl:variables:start -->
 ## Welche Variablen hier greifen
 
-Diese 18 Variablen liest der Abschnitt `nav-search` in `components-header.scss`. Ändern lassen sie sich in QuartzControl unter *Stile → Variablen* — ohne eine Zeile CSS.
+Diese 18 Variablen liest der Abschnitt `nav-search` in `components-header.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |

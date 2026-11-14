@@ -81,7 +81,7 @@ failed on a sum: the seven chapter names are about 880 px wide together, and the
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 27 variables are read by the section `nav-navigations` in `plugin-navigations.scss`. They can be changed in QuartzControl under *Styles → Variables* — without a line of CSS.
+These 27 variables are read by the section `nav-navigations` in `plugin-navigations.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |

@@ -47,7 +47,7 @@ a link exists.
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-This variable is read by `a11y.scss`. It can be changed in QuartzControl under *Styles → Variables* — without a line of CSS.
+This variable is read by `a11y.scss`. It can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |

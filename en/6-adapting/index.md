@@ -8,7 +8,7 @@ translationKey: anpassen/index
 ---
 
 This template is built to be changed. Almost everything you might want to change is a
-**variable**: a named value such as `--tpl-space-md: 1rem`, which QuartzControl shows under
+**variable**: a named value such as `--tpl-space-md: 1rem`, which QuartzHub shows under
 *Styles → Variables* and which you override there, separately for light and dark. No code, no
 file. Only when not the *value* but the *shape* is to change does it take a [[en/7-reference/01-glossary#Stylesheet|stylesheet]] — and even
 for that there is a way that leaves the template itself untouched.
@@ -46,5 +46,5 @@ for that there is a way that leaves the template itself untouched.
 
 > [!warning] Two things first
 > Changes to the template itself — way 2 in 6.1 — can be overwritten by the next import of a
-> template package. And in `custom.scss` QuartzControl rewrites three blocks on every save; what you
+> template package. And in `custom.scss` QuartzHub rewrites three blocks on every save; what you
 > enter there by hand is gone with the next click. Both stand in full in 6.1.

@@ -10,7 +10,7 @@ translationKey: nachschlagen/bekannte-grenzen
 
 Alles hier ist an der gebauten Website gemessen, nicht vermutet. Die meisten Punkte sind Grenzen
 von Quartz oder eines [[7-nachschlagen/01-glossar#Plugin|Plugins]], die eine Vorlage nicht beheben, nur umgehen kann; ein paar sind
-Grenzen von QuartzControl, und die sind gemeldet. Die verlinkte Seite hat jeweils die Einzelheiten.
+Grenzen von QuartzHub. Die verlinkte Seite hat jeweils die Einzelheiten.
 
 ## Beim Schreiben
 
@@ -47,12 +47,12 @@ Grenzen von QuartzControl, und die sind gemeldet. Die verlinkte Seite hat jeweil
 | Quartz rendert keinen Skip-Link; per Tastatur kostet der Weg zum Text einen Tabstopp je Baumzeile | die Gestaltung dafür liegt bereit | [[6-anpassen/06-barrierefreiheit\|6.6 – Barrierefreiheit]] |
 | Das Datum einer Seite kommt nicht aus [[7-nachschlagen/01-glossar#git\|git]], weil `content/` ein [[7-nachschlagen/01-glossar#Symlink\|Symlink]] ist — ein Fehler im Plugin | Datum im Frontmatter | [[4-seiten-steuern/01-titel-beschreibung-datum\|4.1 – Titel, Beschreibung, Datum]] |
 
-## In QuartzControl
+## In QuartzHub
 
 | Grenze | Was stattdessen | Wo |
 | --- | --- | --- |
 | Der [[7-nachschlagen/01-glossar#Baustein\|Baustein]] Übersetzungen erreicht die Überschriften der Komponenten nicht | — | [[6-anpassen/08-das-vorlagenpaket\|6.8 – Das Vorlagenpaket]] |
 | [[7-nachschlagen/01-glossar#Snapshot\|Snapshots]] enthalten den Inhalt nicht, wenn `content/` ein Symlink ist | der [[7-nachschlagen/01-glossar#Vault\|Vault]] sichert sich über sein eigenes git | [[1-einstieg/03-von-der-notiz-zur-website\|1.3 – Von der Notiz zur Website]] |
-| QuartzControl schreibt `@font-face`-Regeln ohne `unicode-range` | die Vorlage ersetzt den erzeugten Block | [[6-anpassen/03-schriften\|6.3 – Schriften]] |
+| QuartzHub schreibt `@font-face`-Regeln ohne `unicode-range` | die Vorlage ersetzt den erzeugten Block | [[6-anpassen/03-schriften\|6.3 – Schriften]] |
 | Im Frame-Editor darf ein Wert kein Komma enthalten, und Längen stehen als Zahl, nicht als Variable | `calc()` ohne Komma; Zahlen | [[6-anpassen/05-seitenraster\|6.5 – Seitenraster]] |
-| Drei Blöcke in `custom.scss` schreibt QuartzControl bei jedem Speichern neu | eigene Regeln außerhalb der Markierungen oder in eine eigene Datei | [[6-anpassen/01-etwas-aendern\|6.1 – Etwas ändern]] |
+| Drei Blöcke in `custom.scss` schreibt QuartzHub bei jedem Speichern neu | eigene Regeln außerhalb der Markierungen oder in eine eigene Datei | [[6-anpassen/01-etwas-aendern\|6.1 – Etwas ändern]] |

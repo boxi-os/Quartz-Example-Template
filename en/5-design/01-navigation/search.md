@@ -60,7 +60,7 @@ With `prefers-reduced-transparency` the translucent surface is replaced by an op
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 18 variables are read by the section `nav-search` in `components-header.scss`. They can be changed in QuartzControl under *Styles → Variables* — without a line of CSS.
+These 18 variables are read by the section `nav-search` in `components-header.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |

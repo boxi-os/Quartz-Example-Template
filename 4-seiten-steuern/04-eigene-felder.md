@@ -47,7 +47,7 @@ danach, und eine [[7-nachschlagen/01-glossar#Layout-Box|Layout-Box]] könnte es 
 
 ## Alle Felder zeigen
 
-Wer alle Felder sehen will, stellt in QuartzControl unter *Plugins → Note properties* die Option
+Wer alle Felder sehen will, stellt in QuartzHub unter *Plugins → Installiert* beim Plugin *Note properties* die Option
 `includeAll` auf wahr. Dann erscheinen auch [[7-nachschlagen/01-glossar#Alias|Aliase]] und Übersetzungsschlüssel.
 
 Wie man Felder *schreibt* und welche Datentypen es gibt:

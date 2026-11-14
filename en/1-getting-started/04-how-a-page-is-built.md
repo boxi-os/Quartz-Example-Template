@@ -17,8 +17,8 @@ than the window.
 
 ## The parts of a page
 
-On the desktop a page has three columns, on a tablet two, on a smartphone one. The names in the table
-are the ones QuartzControl uses in the layout editor as well.
+On the desktop a page has three columns, on a tablet two, on a smartphone one. In brackets stands the
+name under which Quartz keeps the place in its configuration.
 
 | Part | Where | What stands in it |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ added to the page grid, because two boxes side by side cannot otherwise be expre
 exactly one place below the text, and everything put there stands underneath everything else.
 
 Which part lies where is decided by the page grid, called a **[[en/7-reference/01-glossary#Frame|frame]]** in Quartz — more on that in a
-moment. What stands in each part is decided by the layout, in QuartzControl under *Layout*. What
+moment. What stands in each part is decided by the layout, in QuartzHub under *Layout*. What
 each part looks like and why is chapter [[en/5-design/index|5 – The design]].
 
 A drawing of it:

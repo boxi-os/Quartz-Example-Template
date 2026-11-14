@@ -1,19 +1,19 @@
 ---
 title: Example
-description: The handbook of the Example template for QuartzControl — to read, to look things up, and to compare against your own site.
+description: The handbook of the Example template for QuartzHub — to read, to look things up, and to compare against your own site.
 section: Start
 tags:
   - start
 ---
 
-This site is the handbook of the template **Example** for QuartzControl. It explains what the
+This site is the handbook of the template **Example** for QuartzHub. It explains what the
 template does and how to adapt it — and it is the evidence at the same time: every page here is
 built with exactly this template. Whoever changes something on their own site can compare it with
 the original here.
 
 > [!tip] Three doors
 > **New here?** Chapter [[en/1-getting-started/index|1 – Getting started]] explains on four short
-> pages what Obsidian, Quartz and QuartzControl have to do with each other, and how a note becomes
+> pages what Obsidian, Quartz and QuartzHub have to do with each other, and how a note becomes
 > a website.
 >
 > **Writing?** Chapter [[en/2-formatting/index|2 – Formatting]] shows every element you can write
@@ -45,7 +45,7 @@ Three decisions carry everything else; in full they stand under
    light and dark, the thirteen restated [[en/7-reference/01-glossary#Callout|callout]] colours included. Quartz's own do not — eleven of
    their thirteen types fail.
 3. **No [[en/7-reference/01-glossary#Stylesheet|stylesheet]] sets a colour or a measure itself.** Both come from variables that stay
-   editable in QuartzControl after the import.
+   editable in QuartzHub after applying it.
 
 ## Two languages, one vault
 

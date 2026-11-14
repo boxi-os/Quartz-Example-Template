@@ -8,7 +8,7 @@ translationKey: anpassen/index
 ---
 
 Diese Vorlage ist zum Ändern gebaut. Fast alles, was man ändern will, ist eine **Variable**: ein
-benannter Wert wie `--tpl-space-md: 1rem`, den QuartzControl unter *Stile → Variablen* anzeigt und
+benannter Wert wie `--tpl-space-md: 1rem`, den QuartzHub unter *Stile → Variablen* anzeigt und
 den man dort überschreibt, getrennt für hell und dunkel. Kein Code, keine Datei. Erst wenn nicht
 der *Wert*, sondern die *Form* anders werden soll, braucht es ein [[7-nachschlagen/01-glossar#Stylesheet|Stylesheet]] — und auch dafür gibt
 es einen Weg, der die Vorlage selbst nicht anfasst.
@@ -46,5 +46,5 @@ es einen Weg, der die Vorlage selbst nicht anfasst.
 
 > [!warning] Zwei Dinge vorher
 > Änderungen an der Vorlage selbst — Weg 2 in 6.1 — kann der nächste Import eines Vorlagenpakets
-> überschreiben. Und in `custom.scss` schreibt QuartzControl drei Blöcke bei jedem Speichern neu; was man
+> überschreiben. Und in `custom.scss` schreibt QuartzHub drei Blöcke bei jedem Speichern neu; was man
 > dort von Hand einträgt, ist beim nächsten Klick weg. Beides steht ausführlich in 6.1.

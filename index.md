@@ -1,19 +1,19 @@
 ---
 title: Example
-description: Das Handbuch der Vorlage Example für QuartzControl — zum Lesen, zum Nachschlagen und zum Vergleichen mit der eigenen Website.
+description: Das Handbuch der Vorlage Example für QuartzHub — zum Lesen, zum Nachschlagen und zum Vergleichen mit der eigenen Website.
 section: Start
 tags:
   - start
 ---
 
-Diese Website ist das Handbuch der Vorlage **Example** für QuartzControl. Sie erklärt, was die
+Diese Website ist das Handbuch der Vorlage **Example** für QuartzHub. Sie erklärt, was die
 Vorlage tut und wie man sie anpasst — und sie ist zugleich der Beleg: Jede Seite hier ist mit genau
 dieser Vorlage gebaut. Wer an seiner eigenen Website etwas ändert, kann es hier mit dem Original
 vergleichen.
 
 > [!tip] Drei Türen
 > **Neu hier?** Kapitel [[1-einstieg/index|1 – Einstieg]] erklärt auf vier kurzen Seiten, was
-> Obsidian, Quartz und QuartzControl miteinander zu tun haben und wie aus einer Notiz eine Website
+> Obsidian, Quartz und QuartzHub miteinander zu tun haben und wie aus einer Notiz eine Website
 > wird.
 >
 > **Schreiben?** Kapitel [[2-formatierung/index|2 – Formatierung]] zeigt jedes Element, das man in
@@ -45,7 +45,7 @@ Drei Entscheidungen tragen alles andere; ausführlich stehen sie unter
    und dunkel, die dreizehn neu gesetzten Callout-Farben eingeschlossen. Quartz' eigene tun das
    nicht — elf ihrer dreizehn Typen scheitern.
 3. **Kein [[7-nachschlagen/01-glossar#Stylesheet|Stylesheet]] setzt eine Farbe oder ein Maß selbst.** Beides kommt aus Variablen, die nach
-   dem Import in QuartzControl bearbeitbar bleiben.
+   dem Anwenden in QuartzHub bearbeitbar bleiben.
 
 ## Zwei Sprachen, ein Vault
 

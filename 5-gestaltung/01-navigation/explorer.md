@@ -132,7 +132,7 @@ Smartphone startet er geschlossen, sonst stünde vor dem Text erst einmal die ha
 <!-- QuartzControl:variables:start -->
 ## Welche Variablen hier greifen
 
-Diese 38 Variablen liest der Abschnitt `nav-explorer` in `components-navigation.scss`. Ändern lassen sie sich in QuartzControl unter *Stile → Variablen* — ohne eine Zeile CSS.
+Diese 38 Variablen liest der Abschnitt `nav-explorer` in `components-navigation.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |

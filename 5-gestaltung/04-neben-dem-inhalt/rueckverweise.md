@@ -54,7 +54,7 @@ Das ist ein Wort aus dem Werkzeug, nicht aus der Sprache.
 <!-- QuartzControl:variables:start -->
 ## Welche Variablen hier greifen
 
-Diese 11 Variablen liest der Abschnitt `aside-backlinks` in `components-note.scss`. Ändern lassen sie sich in QuartzControl unter *Stile → Variablen* — ohne eine Zeile CSS.
+Diese 11 Variablen liest der Abschnitt `aside-backlinks` in `components-note.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |

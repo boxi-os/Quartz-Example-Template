@@ -15,7 +15,7 @@ gemacht hat, ist hier richtig. Wer Quartz kennt, kann es überfliegen und bei
 
 1. [[1-einstieg/01-was-diese-vorlage-ist|1.1 – Was diese Vorlage ist]] — die Idee dahinter und die
    drei Entscheidungen, aus denen alles folgt.
-2. [[1-einstieg/02-die-werkzeuge|1.2 – Die Werkzeuge]] — Obsidian, Quartz, QuartzControl und [[7-nachschlagen/01-glossar#git|git]]:
+2. [[1-einstieg/02-die-werkzeuge|1.2 – Die Werkzeuge]] — Obsidian, Quartz, QuartzHub und [[7-nachschlagen/01-glossar#git|git]]:
    was jedes davon tut und wie sie zusammenhängen.
 3. [[1-einstieg/03-von-der-notiz-zur-website|1.3 – Von der Notiz zur Website]] — der Weg einer
    Änderung vom Tippen bis zur veröffentlichten Seite.

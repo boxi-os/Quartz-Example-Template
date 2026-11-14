@@ -20,12 +20,12 @@ description, date and tags; everything you can control with it stands in
 
 None of this needs the website yet. You can write for days without building.
 
-## 2 · Looking — the preview in QuartzControl
+## 2 · Looking — the preview in QuartzHub
 
-Under *Preview & Build* QuartzControl starts a **dev server**: Quartz builds the site once and then again
-after every saved change, and a browser window shows it at an address like `localhost:8080`. That
-is your own machine; nobody else sees this page. Whoever saves in Obsidian sees the page in the
-browser seconds later.
+Under *Preview & Build* QuartzHub starts a **dev server**: Quartz builds the site once and then again
+after every saved change, and QuartzHub shows it at an address like `localhost:8080`, in its own
+window or in the browser. That is your own machine; nobody else sees this page. Whoever saves in
+Obsidian sees the page in the preview seconds later.
 
 ## 3 · Building — the build
 
@@ -37,9 +37,9 @@ for folders and tags — and writes finished [[en/7-reference/01-glossary#HTML|H
 
 ## 4 · Publishing
 
-Under *Publish* QuartzControl sends the output folder to a target: a folder, a server via rsync, a [[en/7-reference/01-glossary#git|git]]
-[[en/7-reference/01-glossary#Repository|repository]] for GitHub Pages for instance, or it triggers a webhook. The credentials for that the
-app keeps encrypted. From that moment on the page is public.
+Under *Publish* QuartzHub sends the output folder to a target: a folder, a server via SFTP, FTP or rsync, a [[en/7-reference/01-glossary#git|git]]
+[[en/7-reference/01-glossary#Repository|repository]] for GitHub Pages for instance, or it triggers a webhook. The credentials for that
+QuartzHub keeps in the macOS keychain. From that moment on the page is public.
 
 ## Where the content lives — and why as a symlink
 
@@ -48,11 +48,11 @@ A Quartz project expects its notes in the folder `content/`. Here this folder is
 it lay in the project. The advantage: there is only one copy of the notes. You write in Obsidian,
 and the project has it at once.
 
-QuartzControl creates this link — under *Configuration → Content folder*, when you *link* the
+QuartzHub creates this link — under *Configuration → Site* with *Change source*, when you *link* the
 content to an existing folder instead of *copying* it. Both can be changed later.
 
 > [!warning] What a symlink costs
-> Two things do not follow the link. **Snapshots** — the backups QuartzControl takes before every
+> Two things do not follow the link. **Snapshots** — the backups QuartzHub takes before every
 > larger intervention — leave the content out as soon as `content/` is a link; the vault has to be
 > backed up itself, here through its own git. And the plugin that reads a page's date from git
 > miscalculates at the link and falls back to the file system — see
@@ -61,7 +61,7 @@ content to an existing folder instead of *copying* it. Both can be changed later
 ## Getting the template into a project of your own
 
 Whoever wants not this site but one of their own with this design goes the other way round:
-create a new project in QuartzControl, link your own vault, then import the template under
-*Templates*. QuartzControl shows beforehand which parts the package contains and what in the project is
+create a new project in QuartzHub, link your own vault, then apply the template under
+*Templates*. QuartzHub shows beforehand which parts the package contains and what in the project is
 replaced by them, and takes a snapshot. What comes along and what does not:
 [[en/6-adapting/08-the-template-package|6.8 – The template package]].

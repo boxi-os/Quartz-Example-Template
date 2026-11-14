@@ -14,7 +14,7 @@ meant to look like one.
 ## Out of the box
 
 The *Footer* plugin writes a “Created with Quartz” line with the year, and under it the links its
-options name — four here: Quartz itself, QuartzControl and the two plugins this template uses
+options name — four here: Quartz itself, QuartzHub and the two plugins this template uses
 ([[en/5-design/05-layout-boxes/index|Layout Box]] and multilanguage). Nothing about it is styled; the
 links inherit whatever the body text gives them.
 
@@ -51,12 +51,12 @@ between the two lines.
 > The *Comments* plugin (giscus) is switched off in this template — it needs a GitHub [[en/7-reference/01-glossary#Repository|repository]]
 > that an importing site does not have. The styling travels along anyway — in the lower half of
 > the `site-footer` section in `layout.scss` — so
-> that switching it on in QuartzControl does not drop an unstyled [[en/7-reference/01-glossary#Frame|frame]] under every page.
+> that switching it on in QuartzHub does not drop an unstyled [[en/7-reference/01-glossary#Frame|frame]] under every page.
 
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 11 variables are read by the section `site-footer` in `layout.scss`. They can be changed in QuartzControl under *Styles → Variables* — without a line of CSS.
+These 11 variables are read by the section `site-footer` in `layout.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |

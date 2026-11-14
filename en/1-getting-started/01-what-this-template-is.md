@@ -1,20 +1,20 @@
 ---
 title: 1.1 – What this template is
-description: A design for Quartz sites that you import into QuartzControl — and the three decisions it is made of.
+description: A design for Quartz sites that you apply to a project in QuartzHub — and the three decisions it is made of.
 section: 1 – Getting started
 tags:
   - getting-started
 translationKey: einstieg/was-diese-vorlage-ist
 ---
 
-**Example** is a template for QuartzControl. A template here is a *design*: colours, typefaces,
+**Example** is a template for QuartzHub. A template here is a *design*: colours, typefaces,
 spacing, the page grid, the arrangement of the components, the settings of the [[en/7-reference/01-glossary#Plugin|plugins]] —
 everything that makes a website, except its content. It travels as one file with the extension
-`.qtpl` and is imported into a project of your own in QuartzControl under *Templates*. After that your
+`.qtpl` and is applied to a project of your own in QuartzHub under *Templates*. After that your
 own site looks like this one, with your own notes in it.
 
 The template is meant to be used **and** to be rebuilt. Nothing about it is hidden: every colour
-and every measure is a variable you can change in QuartzControl. Every [[en/7-reference/01-glossary#Stylesheet|stylesheet]] — the file in which the
+and every measure is a variable you can change in QuartzHub. Every [[en/7-reference/01-glossary#Stylesheet|stylesheet]] — the file in which the
 look of a component is described — belongs to exactly one component and is named after it.
 
 ## Why this site exists
@@ -48,7 +48,7 @@ restated here. More under [[en/6-adapting/02-colours-and-contrast|6.2 – Colour
 ### 3. No stylesheet sets a colour or a measure itself
 
 Colours and measures stand in 70 variables, not in the stylesheets. That is not cosmetics: after
-the import, variables stay editable in QuartzControl under *Styles → Variables*; a value that stands in
+applying it, variables stay editable in QuartzHub under *Styles → Variables*; a value that stands in
 a stylesheet file does not. What does stand as a number in a file is named and justified — the
 callout and syntax colours, because they mean a status and are not a palette; the hairlines; and
 the [[en/7-reference/01-glossary#Breakpoint|breakpoints]], because a [[en/7-reference/01-glossary#Media query|media query]] cannot read a variable. More under

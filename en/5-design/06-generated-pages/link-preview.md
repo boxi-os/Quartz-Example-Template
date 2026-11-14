@@ -31,7 +31,7 @@ With `@media (hover: none)` it is switched off entirely. From that follows a rul
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 13 variables are read by the section `page-popover` in `pages.scss`. They can be changed in QuartzControl under *Styles → Variables* — without a line of CSS.
+These 13 variables are read by the section `page-popover` in `pages.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |

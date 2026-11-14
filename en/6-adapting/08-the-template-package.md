@@ -7,8 +7,8 @@ tags:
 translationKey: anpassen/das-vorlagenpaket
 ---
 
-A template travels as one file with the extension `.qtpl`. QuartzControl writes it out of a
-project under *Templates* (export) and reads it into another one (import). The file is an archive
+A template travels as one file with the extension `.qtpl`. QuartzHub creates it from a
+project under *Templates* (*Create template*) and applies it to another one (*Apply template*). The file is an archive
 in which twelve **parts** can lie — each a delimited piece of what makes a project. On import you
 choose which of them to take over.
 
@@ -63,7 +63,7 @@ this one does that through the vault.
 
 > [!warning] The part Translations does not change component headings
 > “[[en/7-reference/01-glossary#Backlinks|Backlinks]]”, “[[en/7-reference/01-glossary#Graph|Graph]] View”, “Recent Notes” come from the plugins themselves, which bring their
-> own language files. What you change in QuartzControl under *Configuration → Translations*
+> own language files. What you change in QuartzHub under *Configuration → Translations*
 > reaches everything the Quartz core labels — not the component headings. Measured on the built
 > page: all three stayed after the change. The mechanism is right; its reach is smaller than you
 > would expect.
@@ -71,5 +71,5 @@ this one does that through the vault.
 ## Passing the template on yourself
 
 Whoever has changed this template and wants to pass the result on exports a new package under
-*Templates* — with the parts that changed. The recipient imports it into their project and
-chooses the same parts. What they overwrite in doing so, QuartzControl tells them beforehand.
+*Templates* — with the parts that changed. The recipient applies it to their project and
+chooses the same parts. What they overwrite in doing so, QuartzHub tells them beforehand.

@@ -29,7 +29,7 @@ wenn eine dritte Sprache dazukommt. Die Liste öffnet sich nach unten, rechtsbü
 mit demselben Schatten wie Suche und Vorschau — den einzigen beiden anderen Stellen dieser Vorlage,
 die wirklich über der Seite schweben.
 
-Die beiden anderen Formen sind trotzdem vollständig gestaltet: Wer in QuartzControl auf `links` oder
+Die beiden anderen Formen sind trotzdem vollständig gestaltet: Wer in QuartzHub auf `links` oder
 `flags` umstellt, bekommt keine ungestaltete Komponente, sondern eine, die in dieselbe Leiste passt.
 Bei `flags` wächst das Emoji auf Lesegröße und der Button bleibt quadratisch.
 
@@ -64,7 +64,7 @@ auf Englisch, unabhängig von der Browsersprache.
 <!-- QuartzControl:variables:start -->
 ## Welche Variablen hier greifen
 
-Diese 23 Variablen liest der Abschnitt `nav-language-switcher` in `plugin-multilanguage.scss`. Ändern lassen sie sich in QuartzControl unter *Stile → Variablen* — ohne eine Zeile CSS.
+Diese 23 Variablen liest der Abschnitt `nav-language-switcher` in `plugin-multilanguage.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |

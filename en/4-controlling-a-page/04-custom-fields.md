@@ -47,8 +47,8 @@ and a [[en/7-reference/01-glossary#Layout box|layout box]] could insert it as th
 
 ## Showing all fields
 
-Whoever wants to see all fields sets the option `includeAll` to true in QuartzControl under
-*Plugins → Note properties*. Then [[en/7-reference/01-glossary#Alias|aliases]] and translation keys appear as well.
+Whoever wants to see all fields sets the option `includeAll` to true in QuartzHub under
+*Plugins → Installed*, on the plugin *Note properties*. Then [[en/7-reference/01-glossary#Alias|aliases]] and translation keys appear as well.
 
 How to *write* fields and which data types there are:
 [[en/2-formatting/11-properties/index|2.11 – Properties]].

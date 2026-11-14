@@ -1,20 +1,20 @@
 ---
 title: 1.1 – Was diese Vorlage ist
-description: Eine Gestaltung für Quartz-Websites, die man in QuartzControl importiert — und die drei Entscheidungen, aus denen sie besteht.
+description: Eine Gestaltung für Quartz-Websites, die man in QuartzHub auf ein Projekt anwendet — und die drei Entscheidungen, aus denen sie besteht.
 section: 1 – Einstieg
 tags:
   - einstieg
 translationKey: einstieg/was-diese-vorlage-ist
 ---
 
-**Example** ist eine Vorlage für QuartzControl. Eine Vorlage ist hier eine *Gestaltung*: Farben,
+**Example** ist eine Vorlage für QuartzHub. Eine Vorlage ist hier eine *Gestaltung*: Farben,
 Schriften, Abstände, das Seitenraster, die Anordnung der [[7-nachschlagen/01-glossar#Baustein|Bausteine]], die Einstellungen der [[7-nachschlagen/01-glossar#Plugin|Plugins]] —
 alles, was eine Website ausmacht, außer ihrem Inhalt. Sie wird als eine Datei mit der Endung
-`.qtpl` weitergegeben und in QuartzControl unter *Vorlagen* in ein eigenes Projekt importiert. Danach
+`.qtpl` weitergegeben und in QuartzHub unter *Vorlagen* auf ein eigenes Projekt angewendet. Danach
 sieht die eigene Website aus wie diese hier, mit den eigenen Notizen darin.
 
 Die Vorlage ist zum Benutzen gedacht **und** zum Umbauen. Nichts an ihr ist versteckt: Jede Farbe
-und jedes Maß ist eine Variable, die man in QuartzControl ändern kann. Jedes [[7-nachschlagen/01-glossar#Stylesheet|Stylesheet]] — die Datei, in
+und jedes Maß ist eine Variable, die man in QuartzHub ändern kann. Jedes [[7-nachschlagen/01-glossar#Stylesheet|Stylesheet]] — die Datei, in
 der das Aussehen einer Komponente beschrieben ist — gehört zu genau einer Komponente und ist nach
 ihr benannt.
 
@@ -49,7 +49,7 @@ Deshalb sind sie hier neu gesetzt. Mehr unter [[6-anpassen/02-farben-und-kontras
 ### 3. Kein Stylesheet setzt eine Farbe oder ein Maß selbst
 
 Farben und Maße stehen in 70 Variablen, nicht in den Stylesheets. Das ist keine Kosmetik: Nach dem
-Import bleiben Variablen in QuartzControl unter *Stile → Variablen* bearbeitbar; ein Wert, der in einer
+Import bleiben Variablen in QuartzHub unter *Stile → Variablen* bearbeitbar; ein Wert, der in einer
 Stylesheet-Datei steht, nicht. Was trotzdem als Zahl in einer Datei steht, ist benannt und
 begründet — die Callout- und Syntaxfarben, weil sie einen Status bedeuten und keine Palette sind;
 die Haarlinien; und die Umbruchbreiten, weil eine [[7-nachschlagen/01-glossar#Media-Query|Media-Query]] keine Variable lesen kann. Mehr unter
