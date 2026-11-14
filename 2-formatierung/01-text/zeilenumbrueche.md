@@ -56,13 +56,15 @@ leicht verloren geht.
 
 ## Der Schalter dahinter
 
-Das [[7-nachschlagen/01-glossar#Plugin|Plugin]] *Hard line breaks* dreht diese Regel um: Mit ihm wird **jeder** Umbruch im Quelltext zu
-einem Umbruch auf der Seite. Obsidian selbst verhält sich so, weshalb der Schalter naheliegt.
+Obsidian hat für diese Regel eine Einstellung, die strikten Zeilenumbrüche, und Quartz übernimmt sie
+seit 5.1 als Option `strictLineBreaks` des [[7-nachschlagen/01-glossar#Plugin|Plugins]]
+*Obsidian flavored markdown*. Ist sie aus, und das ist in Obsidian wie in Quartz die Vorgabe, wird
+**jeder** Umbruch im Quelltext zu einem Umbruch auf der Seite.
 
-> [!warning] Diese Vorlage lässt ihn aus
-> Gemessen, bevor er ausgeschaltet wurde: neun aufgezwungene Umbrüche auf einer einzigen Seite,
+> [!warning] Diese Vorlage schaltet sie ein
+> Gemessen ohne sie, mit Quartz 5.1: 3.081 aufgezwungene Umbrüche auf 228 Seiten dieser Website,
 > jeder mitten im Satz. Wer seine Notizen im Editor umbricht — und das tut fast jeder, der lange
-> Texte schreibt — bekommt mit dem Plugin einen zerhackten Fließtext.
+> Texte schreibt —, bekommt ohne die Option einen zerhackten Fließtext.
 >
 > Wer zeilenweise schreibt (Listen, Verse, kurze Zeilen) und den Umbruch wirklich meint, schaltet
-> es in QuartzHub unter *Plugins* wieder ein.
+> sie in QuartzHub unter *Plugins → Installiert* beim Plugin *Obsidian flavored markdown* wieder aus.

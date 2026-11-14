@@ -57,13 +57,15 @@ lost.
 
 ## The switch behind it
 
-The *Hard line breaks* [[en/7-reference/01-glossary#Plugin|plugin]] reverses this rule: with it, **every** break in the source becomes a
-break on the page. Obsidian itself behaves that way, which makes the switch tempting.
+Obsidian has a setting for this rule, strict line breaks, and since 5.1 Quartz takes it over as the
+`strictLineBreaks` option of the *Obsidian flavored markdown*
+[[en/7-reference/01-glossary#Plugin|plugin]]. With it off, the default in Obsidian and in Quartz
+alike, **every** break in the source becomes a break on the page.
 
-> [!warning] This template leaves it off
-> Measured before it was switched off: nine forced breaks on a single page, every one of them in
-> the middle of a sentence. Anyone who wraps their notes in the editor — and almost everyone
-> writing long texts does — gets chopped-up body text with the plugin.
+> [!warning] This template switches it on
+> Measured without it, on Quartz 5.1: 3,081 forced breaks on 228 pages of this website, every one
+> of them in the middle of a sentence. Anyone who wraps their notes in the editor — and almost
+> everyone writing long texts does — gets chopped-up body text without the option.
 >
 > Anyone writing line by line (lists, verse, short lines) who really means the break switches it
-> back on in QuartzHub under *Plugins*.
+> off again in QuartzHub under *Plugins → Installed*, on the plugin *Obsidian flavored markdown*.
