@@ -39,15 +39,15 @@ Fläche.
 
 ## Was gemessen wird
 
-**93 Paare**, bei jedem Lauf: jede Text-auf-Grund-Kombination in beiden Modi, die Alpha-Farben über
+**93 Paare**: jede Text-auf-Grund-Kombination in beiden Modi, die Alpha-Farben über
 den Grund gerechnet, alle dreizehn Callout-Farben gegen den Grund *und* gegen ihre eigene getönte
-Fläche, und seit dem 05.09.2026 die fünf korrigierten Farben des Syntax-Themas gegen die Fläche des
+Fläche, und die fünf korrigierten Farben des Syntax-Themas gegen die Fläche des
 Codeblocks. Der knappste Wert liegt bei 4,61:1 gegen eine Schwelle von 4,5 — der überfahrene Link
 auf einer Karte, und genau dafür wurde `tertiary` am 09.09.2026 noch einmal abgedunkelt.
 
-Die drei Prüfungen lesen ihre Werte aus verschiedenen Dateien, aber nach demselben Prinzip: aus
-`palette.mjs`, aus `callouts.scss` und aus `content.scss` — immer aus dem, was ausgeliefert
-wird, nie aus einer zweiten Liste, die man vergessen kann.
+Gemessen wird, was ausgeliefert wird: die Palette aus *Stile → Basis*, die Callout- und Code-Farben
+aus dem Theme „QuartzHub Basis“. QuartzHub selbst prüft keinen Kontrast; wer eine dieser Farben
+ändert, misst sie selbst nach.
 
 ## Die eine Ausnahme, und wohin sie führt
 

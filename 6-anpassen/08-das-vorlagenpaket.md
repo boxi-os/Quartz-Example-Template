@@ -17,16 +17,16 @@ was ein Projekt ausmacht. Beim Anwenden wählt man aus, welche davon man überni
 | Baustein | Was er trägt | In dieser Vorlage |
 | --- | --- | --- |
 | Farben & Schriften | die neun Farbrollen für hell und dunkel, die drei Schriftrollen, woher Schriften geladen werden | gefüllt — [[6-anpassen/02-farben-und-kontrast\|6.2]], [[6-anpassen/03-schriften\|6.3]] |
-| CSS-Variablen | eigene Werte für Variablen, getrennt nach hell und dunkel | 70 Variablen — [[6-anpassen/04-variablen\|6.4]] |
-| Eigenes [[7-nachschlagen/01-glossar#CSS und SCSS\|CSS]] | `custom.scss` und alle eigenen [[7-nachschlagen/01-glossar#Stylesheet\|Stylesheets]] samt Ladereihenfolge | 30 Stylesheets — [[5-gestaltung/index\|Kapitel 5]] |
-| Schriftdateien | mitgebrachte Schriftdateien und ihre `@font-face`-Regeln | vier Dateien, 157 KB — [[6-anpassen/03-schriften\|6.3]] |
+| CSS-Variablen | eigene Werte für Variablen, getrennt nach hell und dunkel | 61 Variablen — [[6-anpassen/04-variablen\|6.4]] |
+| Eigenes [[7-nachschlagen/01-glossar#CSS und SCSS\|CSS]] | `custom.scss` und alle eigenen [[7-nachschlagen/01-glossar#Stylesheet\|Stylesheets]] samt Ladereihenfolge | 13 Stylesheets — [[5-gestaltung/index\|Kapitel 5]] |
+| Schriftdateien | mitgebrachte Schriftdateien und ihre `@font-face`-Regeln | drei Dateien, 105 KB — [[6-anpassen/03-schriften\|6.3]] |
 | Statische Dateien | alles unter `quartz/static/` außer den Schriften: Logos, Bilder, Textschnipsel | zwei Schnipsel — [[5-gestaltung/05-layout-boxen/die-instanzen\|Die Instanzen]] |
 | Layout | welche Komponente wo erscheint, je Seitentyp, und die Umbruchbreiten | gefüllt — [[1-einstieg/04-so-ist-eine-seite-aufgebaut\|1.4]] |
 | Eigene [[7-nachschlagen/01-glossar#Frame\|Frames]] | selbst gebaute Seitenraster; werden im Ziel neu registriert, nicht kopiert | vier — [[6-anpassen/05-seitenraster\|6.5]] |
 | [[7-nachschlagen/01-glossar#Plugin\|Plugins]] | alle Plugin-Einträge mit Optionen, Reihenfolge und Position | gefüllt, darunter sieben [[7-nachschlagen/01-glossar#Layout-Box\|Layout-Boxen]] — [[5-gestaltung/05-layout-boxen/index\|5.5]] |
 | Übersetzungen | Texte, die in Quartz' Sprachdateien geändert wurden | gefüllt, mit einer Einschränkung (unten) |
 | Theme-Presets | gespeicherte Zusammenstellungen von Farben und Schriften | zwei: hell und dunkel |
-| Community-Theme | ein installiertes Theme mit seinen Einstellungen | leer — diese Vorlage ist selbst das Theme |
+| Theme | das Theme des Projekts mit seinen Einstellungen, ein eigenes samt Ordner | „QuartzHub Basis“ — das Aussehen der Notiz, auch für Obsidian |
 | Inhalt | die Notizen selbst | leer — der Inhalt liegt im [[7-nachschlagen/01-glossar#Vault\|Vault]] |
 
 Der Import zeigt vorher, welche Bausteine das Paket enthält und was im Projekt dadurch ersetzt
@@ -35,7 +35,7 @@ wird, und legt einen [[7-nachschlagen/01-glossar#Snapshot|Snapshot]] an — eine
 ## Was mitreist und was nicht
 
 Von den *Dateien* eines Projekts trägt ein Paket alles unter `quartz/styles/` (Eigenes CSS) und
-alles unter `quartz/static/` — die Schriftdateien in ihrem eigenen Baustein, Logos, Bilder und
+alles unter `quartz/static/`, dazu den Ordner eines eigenen Themes — die Schriftdateien in ihrem eigenen Baustein, Logos, Bilder und
 Schnipsel-Dateien im Baustein *Statische Dateien*.
 
 Dass letzterer existiert, ist neu: Bis zum 06.09.2026 blieb alles außer den Schriften zurück, und

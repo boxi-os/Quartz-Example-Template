@@ -132,46 +132,47 @@ Smartphone startet er geschlossen, sonst stünde vor dem Text erst einmal die ha
 <!-- QuartzControl:variables:start -->
 ## Welche Variablen hier greifen
 
-Diese 38 Variablen liest der Abschnitt `nav-explorer` in `components-navigation.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
+Diese 39 Variablen liest der Abschnitt `nav-explorer` in `components-navigation.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |
 | `--dark` | `#17171A` · dunkel `#FCFCFA` | 13 weitere Komponenten |
-| `--darkgray` | `#333333` · dunkel `#DDDDDD` | 18 weitere Komponenten |
+| `--darkgray` | `#333333` · dunkel `#DDDDDD` | 16 weitere Komponenten |
 | `--explorer-ring-reach` | im Stylesheet gesetzt (`components-navigation.scss`) | nur hier |
-| `--gray` | `#5F5F5F` · dunkel `#A1A1A1` | 22 weitere Komponenten |
-| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 15 weitere Komponenten |
+| `--gray` | `#5F5F5F` · dunkel `#A1A1A1` | 21 weitere Komponenten |
+| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 12 weitere Komponenten |
 | `--icon-close` | im Stylesheet gesetzt (`foundation.scss`) | nur hier |
 | `--icon-file` | im Stylesheet gesetzt (`foundation.scss`) | nur hier |
 | `--icon-folder` | im Stylesheet gesetzt (`foundation.scss`) | nur hier |
 | `--icon-folder-open` | im Stylesheet gesetzt (`foundation.scss`) | nur hier |
-| `--light` | `#FCFCFA` · dunkel `#16171A` | 14 weitere Komponenten |
 | `--secondary` | `#1463A3` · dunkel `#699DC3` | 19 weitere Komponenten |
-| `--tpl-accent-bar` | `3px` | 6 weitere Komponenten |
+| `--tpl-accent-bar` | `3px` | 5 weitere Komponenten |
 | `--tpl-backdrop` | `rgba(0, 0, 0, 0.3)` | Die Navigation |
 | `--tpl-backdrop-blur` | `4px` | Die Navigation |
+| `--tpl-col-left-bg` | `var(--light)` = `#FCFCFA` | 6.4 – Variablen, Die Navigation |
 | `--tpl-drawer-width` | `min(86vw, 340px)` | Die Navigation |
-| `--tpl-focus-offset` | `2px` | Callouts, 6.4 – Variablen |
-| `--tpl-focus-width` | `2px` | Callouts, 6.4 – Variablen |
+| `--tpl-focus-offset` | `2px` | 3 weitere Komponenten |
+| `--tpl-focus-width` | `2px` | 3 weitere Komponenten |
+| `--tpl-header-bg` | `var(--light)` = `#FCFCFA` | Kopfbereich, Die Navigation |
 | `--tpl-header-h` | im Stylesheet gesetzt (`layout.scss`) | 6.4 – Variablen, Die Navigation |
 | `--tpl-icon` | `1.1rem` | 3 weitere Komponenten |
 | `--tpl-icon-sm` | `0.95rem` | 3 weitere Komponenten |
-| `--tpl-indent` | `0.85rem` | Inhaltsverzeichnis, Die Navigation |
+| `--tpl-indent` | `0.85rem` | Die Navigation, Inhaltsverzeichnis |
 | `--tpl-motion` | `150ms ease` | 13 weitere Komponenten |
 | `--tpl-radius-lg` | `14px` | 3 weitere Komponenten |
-| `--tpl-radius-md` | `8px` | 17 weitere Komponenten |
-| `--tpl-radius-sm` | `4px` | 10 weitere Komponenten |
-| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 19 weitere Komponenten |
-| `--tpl-rule-width` | `1px` | 25 weitere Komponenten |
+| `--tpl-radius-md` | `8px` | 16 weitere Komponenten |
+| `--tpl-radius-sm` | `4px` | 8 weitere Komponenten |
+| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 18 weitere Komponenten |
+| `--tpl-rule-width` | `1px` | 23 weitere Komponenten |
 | `--tpl-shadow` | `0 6px 24px rgba(23, 23, 26, 0.10)` · dunkel `0 6px 24px rgba(0, 0, 0, 0.55)` | 5 weitere Komponenten |
-| `--tpl-space-2xs` | `0.25rem` | 16 weitere Komponenten |
-| `--tpl-space-lg` | `1.5rem` | 12 weitere Komponenten |
-| `--tpl-space-md` | `1rem` | 18 weitere Komponenten |
-| `--tpl-space-xs` | `0.5rem` | 20 weitere Komponenten |
-| `--tpl-surface` | `var(--lightgray)` = `#DDDDDD` | 6 weitere Komponenten |
-| `--tpl-surface-tint` | `var(--highlight)` = `rgba(42, 78, 108, 0.10)` | 14 weitere Komponenten |
-| `--tpl-target` | `44px` | 12 weitere Komponenten |
-| `--tpl-text-sm` | `0.875rem` | 20 weitere Komponenten |
+| `--tpl-space-2xs` | `0.25rem` | 14 weitere Komponenten |
+| `--tpl-space-lg` | `1.5rem` | 11 weitere Komponenten |
+| `--tpl-space-md` | `1rem` | 16 weitere Komponenten |
+| `--tpl-space-xs` | `0.5rem` | 17 weitere Komponenten |
+| `--tpl-surface` | `var(--lightgray)` = `#DDDDDD` | 7 weitere Komponenten |
+| `--tpl-surface-tint` | `var(--highlight)` = `rgba(42, 78, 108, 0.10)` | 13 weitere Komponenten |
+| `--tpl-target` | `44px` | 13 weitere Komponenten |
+| `--tpl-text-sm` | `0.875rem` | 18 weitere Komponenten |
 | `--tpl-text-xs` | `0.78rem` | 10 weitere Komponenten |
 | `--tpl-tracking-label` | `0.08em` | 9 weitere Komponenten |
 

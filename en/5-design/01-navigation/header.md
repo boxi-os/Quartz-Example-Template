@@ -81,27 +81,28 @@ explicitly.
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 17 variables are read by the section `nav-header` in `components-header.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
+These 18 variables are read by the section `nav-header` in `components-header.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |
 | `--dark` | `#17171A` · dark `#FCFCFA` | 13 other components |
-| `--gray` | `#5F5F5F` · dark `#A1A1A1` | 22 other components |
-| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 15 other components |
-| `--light` | `#FCFCFA` · dark `#16171A` | 14 other components |
+| `--gray` | `#5F5F5F` · dark `#A1A1A1` | 21 other components |
+| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 12 other components |
 | `--secondary` | `#1463A3` · dark `#699DC3` | 19 other components |
 | `--titleFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | only here |
+| `--tpl-header-bg` | `var(--light)` = `#FCFCFA` | The explorer, The navigation |
+| `--tpl-header-inline-pad` | `var(--tpl-space-lg)` = `1.5rem` | only here |
 | `--tpl-header-pad` | set in the stylesheet (`layout.scss`) | 6.4 – Variables |
 | `--tpl-header-title` | set in the stylesheet (`layout.scss`) | only here |
 | `--tpl-page-fade` | `24px` | 6.4 – Variables |
-| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 19 other components |
-| `--tpl-rule-width` | `1px` | 25 other components |
-| `--tpl-space-2xs` | `0.25rem` | 16 other components |
+| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 18 other components |
+| `--tpl-rule-width` | `1px` | 23 other components |
+| `--tpl-space-2xs` | `0.25rem` | 14 other components |
 | `--tpl-space-sm` | `0.75rem` | 10 other components |
-| `--tpl-space-xs` | `0.5rem` | 20 other components |
-| `--tpl-target` | `44px` | 12 other components |
+| `--tpl-space-xs` | `0.5rem` | 17 other components |
+| `--tpl-target` | `44px` | 13 other components |
 | `--tpl-text-base` | `1rem` | 4 other components |
-| `--tpl-text-sm` | `0.875rem` | 20 other components |
+| `--tpl-text-sm` | `0.875rem` | 18 other components |
 
 *This table is generated: it is read out of the stylesheets rather than kept by hand.*
 <!-- QuartzControl:variables:end -->

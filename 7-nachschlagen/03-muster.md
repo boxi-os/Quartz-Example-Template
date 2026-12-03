@@ -26,11 +26,11 @@ an diese, damit sie zum Rest passt.
    man bedient — [[7-nachschlagen/01-glossar#WCAG|WCAG]] verlangt dort 3:1.
 4. **Alles, was man antippt, ist mindestens 44 px groß** (`--tpl-target`). WCAG verlangt 24; 44
    ist die Größe, bei der niemand zielen muss.
-5. **Zwei Zeilenabstände, nicht einer.** 1,65 für den Fließtext, 1,45 für alles in Kleinschrift —
+5. **Zwei Zeilenabstände, nicht einer.** 1,6 für den Fließtext, fest 1,4 rem für alles in Kleinschrift —
    die Seitenleisten und die Fußzeile. Derselbe Abstand bei kleinerer Schrift zerreißt einen
    Absatz in Einzelzeilen.
 6. **Ein überfahrener Link** wird akzentfarbig und unterstrichen, mit tiefer gesetzter
-   Unterstreichung. Dieselbe Geste in acht Stylesheets, derselbe Wert aus einer Variable.
+   Unterstreichung. Dieselbe Geste überall um die Notiz herum, derselbe Wert aus einer Variable.
 7. **Alle Ausklapp-Pfeile sind dieselbe Chevron** aus dem Lucide-Satz — im Explorer, im
    Inhaltsverzeichnis, in der aufklappbaren [[7-nachschlagen/01-glossar#Layout-Box|Layout-Box]].
 8. **Was über den Rand läuft, scrollt in sich selbst** und blendet dabei weich aus, statt die

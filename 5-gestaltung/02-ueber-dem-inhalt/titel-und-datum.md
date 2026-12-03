@@ -17,7 +17,8 @@ Zeilen werden ausgeglichen statt gefüllt (`text-wrap: balance`): Ein Titel wird
 Zeile für Zeile gelesen, und einer, der nach vier Wörtern umbricht, sieht aus wie ein Versehen.
 
 Auf schmalen Bildschirmen sinkt er eine Stufe — bei 390 px wäre die volle Größe der halbe
-Bildschirm.
+Bildschirm. Das alles steht im Theme „QuartzHub Basis“ und gilt in Obsidian auch für den Titel über
+der Notiz. Ein eigener Wert für `--inline-title-size` ersetzt beide Stufen, auch die kleinere.
 
 ## Datum und Lesezeit
 
@@ -51,17 +52,24 @@ Aus dem [[7-nachschlagen/01-glossar#Frontmatter|Frontmatter]], sonst aus dem Dat
 <!-- QuartzControl:variables:start -->
 ## Welche Variablen hier greifen
 
-Diese 7 Variablen liest der Abschnitt `meta-title-and-date` in `content.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
+Diese 5 Variablen liest der Anfang von `content.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |
-| `--gray` | `#5F5F5F` · dunkel `#A1A1A1` | 22 weitere Komponenten |
-| `--tpl-rule-strong` | `var(--gray)` = `#5F5F5F` | 8 weitere Komponenten |
-| `--tpl-space-2xs` | `0.25rem` | 16 weitere Komponenten |
-| `--tpl-space-xs` | `0.5rem` | 20 weitere Komponenten |
-| `--tpl-text-2xl` | `1.75rem` | 6.4 – Variablen |
-| `--tpl-text-3xl` | `2.25rem` | 6.4 – Variablen, Fehlerseite |
-| `--tpl-text-sm` | `0.875rem` | 20 weitere Komponenten |
+| `--gray` | `#5F5F5F` · dunkel `#A1A1A1` | 21 weitere Komponenten |
+| `--tpl-rule-strong` | `var(--gray)` = `#5F5F5F` | 6 weitere Komponenten |
+| `--tpl-space-2xs` | `0.25rem` | 14 weitere Komponenten |
+| `--tpl-space-xs` | `0.5rem` | 17 weitere Komponenten |
+| `--tpl-text-sm` | `0.875rem` | 18 weitere Komponenten |
 
-*Diese Tabelle ist erzeugt: Sie wird aus den Stylesheets gelesen, nicht von Hand gepflegt.*
+Diese 4 Variablen setzt das Theme „QuartzHub Basis“, in Obsidians Namen. Auch sie stehen unter *Stile → Variablen*; ein neuer Wert kommt ins Theme und gilt damit auch in Obsidian.
+
+| Variable | Wert |
+| --- | --- |
+| `--inline-title-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--inline-title-margin-bottom` | `var(--size-4-2)` |
+| `--inline-title-size` | `2.25em` |
+| `--inline-title-weight` | `700` |
+
+*Diese Tabellen sind erzeugt: Sie werden aus den Stylesheets und dem Theme gelesen, nicht von Hand gepflegt.*
 <!-- QuartzControl:variables:end -->

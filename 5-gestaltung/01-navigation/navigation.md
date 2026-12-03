@@ -81,35 +81,39 @@ rund 680 px übrig.
 <!-- QuartzControl:variables:start -->
 ## Welche Variablen hier greifen
 
-Diese 27 Variablen liest der Abschnitt `nav-navigations` in `plugin-navigations.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
+Diese 31 Variablen liest der Abschnitt `nav-navigations` in `plugin-navigations.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |
-| `--gray` | `#5F5F5F` · dunkel `#A1A1A1` | 22 weitere Komponenten |
-| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 15 weitere Komponenten |
-| `--light` | `#FCFCFA` · dunkel `#16171A` | 14 weitere Komponenten |
-| `--tpl-accent-bar` | `3px` | 6 weitere Komponenten |
+| `--gray` | `#5F5F5F` · dunkel `#A1A1A1` | 21 weitere Komponenten |
+| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 12 weitere Komponenten |
+| `--tpl-accent-bar` | `3px` | 5 weitere Komponenten |
 | `--tpl-backdrop` | `rgba(0, 0, 0, 0.3)` | Explorer |
 | `--tpl-backdrop-blur` | `4px` | Explorer |
+| `--tpl-col-left-bg` | `var(--light)` = `#FCFCFA` | 6.4 – Variablen, Explorer |
 | `--tpl-drawer-width` | `min(86vw, 340px)` | Explorer |
-| `--tpl-header-h` | im Stylesheet gesetzt (`layout.scss`) | Explorer, 6.4 – Variablen |
+| `--tpl-header-bg` | `var(--light)` = `#FCFCFA` | Kopfbereich, Explorer |
+| `--tpl-header-h` | im Stylesheet gesetzt (`layout.scss`) | 6.4 – Variablen, Explorer |
 | `--tpl-icon` | `1.1rem` | 3 weitere Komponenten |
 | `--tpl-icon-sm` | `0.95rem` | 3 weitere Komponenten |
 | `--tpl-indent` | `0.85rem` | Explorer, Inhaltsverzeichnis |
-| `--tpl-leading-normal` | `1.6` | 6.4 – Variablen |
+| `--tpl-leading-normal` | `1.6` | 6.4 – Variablen, plugin-forms |
 | `--tpl-motion` | `150ms ease` | 13 weitere Komponenten |
-| `--tpl-radius-md` | `8px` | 17 weitere Komponenten |
-| `--tpl-radius-sm` | `4px` | 10 weitere Komponenten |
-| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 19 weitere Komponenten |
-| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 11 weitere Komponenten |
-| `--tpl-rule-width` | `1px` | 25 weitere Komponenten |
+| `--tpl-radius-md` | `8px` | 16 weitere Komponenten |
+| `--tpl-radius-sm` | `4px` | 8 weitere Komponenten |
+| `--tpl-rail-bg` | `var(--tpl-col-left-bg)` | nur hier |
+| `--tpl-rail-open-width` | `min(20rem, 100vw)` | nur hier |
+| `--tpl-rail-width` | `3.5rem` | nur hier |
+| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 18 weitere Komponenten |
+| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 12 weitere Komponenten |
+| `--tpl-rule-width` | `1px` | 23 weitere Komponenten |
 | `--tpl-shadow` | `0 6px 24px rgba(23, 23, 26, 0.10)` · dunkel `0 6px 24px rgba(0, 0, 0, 0.55)` | 5 weitere Komponenten |
-| `--tpl-space-2xs` | `0.25rem` | 16 weitere Komponenten |
-| `--tpl-space-lg` | `1.5rem` | 12 weitere Komponenten |
-| `--tpl-space-md` | `1rem` | 18 weitere Komponenten |
-| `--tpl-space-xs` | `0.5rem` | 20 weitere Komponenten |
-| `--tpl-target` | `44px` | 12 weitere Komponenten |
-| `--tpl-text-sm` | `0.875rem` | 20 weitere Komponenten |
+| `--tpl-space-2xs` | `0.25rem` | 14 weitere Komponenten |
+| `--tpl-space-lg` | `1.5rem` | 11 weitere Komponenten |
+| `--tpl-space-md` | `1rem` | 16 weitere Komponenten |
+| `--tpl-space-xs` | `0.5rem` | 17 weitere Komponenten |
+| `--tpl-target` | `44px` | 13 weitere Komponenten |
+| `--tpl-text-sm` | `0.875rem` | 18 weitere Komponenten |
 | `--tpl-text-xs` | `0.78rem` | 10 weitere Komponenten |
 | `--tpl-tracking-label` | `0.08em` | 9 weitere Komponenten |
 

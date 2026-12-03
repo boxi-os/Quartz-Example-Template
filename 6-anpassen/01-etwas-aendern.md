@@ -12,18 +12,25 @@ denkt.
 
 ## 1 · Eine Variable
 
-**Der Normalfall.** 70 Variablen tragen jede Farbe und jedes Maß dieser Vorlage; keine Zeile CSS ist
-dafür nötig. In der App unter *Stile → Variablen*, getrennt nach hell und dunkel.
+**Der Normalfall.** Variablen tragen fast jede Farbe und jedes Maß dieser Vorlage; keine Zeile CSS ist
+dafür nötig. In QuartzHub unter *Stile → Variablen*, getrennt nach hell und dunkel. Es gibt zwei
+Arten: 61 eigene Variablen (`--tpl-…`) für alles um die Notiz herum und Obsidians Variablen
+(`--callout-tip`, `--h2-size`) für die Notiz selbst. Die zweiten stehen im Theme „QuartzHub Basis“,
+und QuartzHub schreibt einen neuen Wert dorthin.
 
 Welche Variable wo greift, steht auf jeder Seite in [[5-gestaltung/index|Kapitel 5]] ganz unten — samt der Spalte, die
-sagt, was sich noch mit ändert. `--tpl-space-md` anzufassen bewegt die ganze Website; `--tpl-fade`
+sagt, was sich noch mit ändert. `--tpl-space-md` anzufassen bewegt alles um die Notiz herum; `--tpl-fade`
 bewegt zwei weiche Kanten.
 
 ## 2 · Eine Regel im vorhandenen Stylesheet
 
-Wenn eine Variable nicht reicht, weil es nicht der Wert ist, sondern die Form: die zwölf Stylesheets
+Wenn eine Variable nicht reicht, weil es nicht der Wert ist, sondern die Form: die dreizehn Stylesheets
 liegen unter *Stile → Eigenes CSS*, **in Abschnitten je Komponente**. In welcher Datei und in welchem
 Abschnitt eine Komponente steht, sagt die Tabelle unten auf ihrer Seite.
+
+Wie die Notiz selbst aussieht, steht nicht in ihnen, sondern im Theme:
+`themes/QuartzHub Basis/theme.css` im Projektordner. QuartzHub schreibt darin nur in seine markierten
+Blöcke, alles andere darfst du ändern.
 
 Das ändert die Vorlage selbst. Beim nächsten Import eines Vorlagenpakets kann das überschrieben
 werden — für eine dauerhafte Änderung ist der dritte Weg der sicherere.
@@ -48,8 +55,8 @@ sechs weitere, fest im Quartz-Skript verdrahtet). Alles andere färbt Mermaid se
 es als `<style>` mit der Kennung des jeweiligen SVG in die Grafik, also mit einem ID-Selektor, den
 keine Klassenregel schlägt.
 
-Deshalb stehen im Abschnitt `body-mermaid` von `content.scss` 129 `!important` — und deshalb braucht
-auch deine eigene Regel eins. Zum Vergleich: In allen anderen Abschnitten zusammen sind es 21, jedes
+Deshalb stehen im Abschnitt `body-mermaid` von `content.scss` 133 `!important` — und deshalb braucht
+auch deine eigene Regel eins. Zum Vergleich: In allen anderen Abschnitten zusammen sind es 17, jedes
 mit einer Begründung daneben.
 
 ## Was du nicht anfassen solltest

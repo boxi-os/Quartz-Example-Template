@@ -12,9 +12,10 @@ translationKey: gestaltung/im-inhalt/tabellen-und-medien
 
 **Out of the box** Quartz [[en/7-reference/01-glossary#Frame|frames]] the table and sets the padding directly on the element.
 
-**In this template** there are no vertical lines and no outer frame: a hairline under each row, a
-heavier one under the header, and the last row loses its line. The header is set in the heading
-typeface and does not wrap.
+**In this template** there are no vertical lines and no outer frame: a hairline under each row,
+and the last row loses its line. The header is set semibold in the heading typeface and does not
+wrap. These rules, and those for images, embeds and embedded notes below, stand in the theme
+“QuartzHub Basis” and apply in Obsidian too.
 
 The scrolling sits on the container Quartz puts around every table — **not on the table itself.**
 The obvious first attempt (`display: block; overflow-x: auto` on the `<table>`) takes the table
@@ -41,22 +42,28 @@ the box** an embed is not visually separated from the surrounding text.
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 12 variables are read by the section `body-media` in `content.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
+These 2 variables are read by the section `body-media` in `content.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |
-| `--gray` | `#5F5F5F` · dark `#A1A1A1` | 22 other components |
-| `--tpl-radius-md` | `8px` | 17 other components |
-| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 19 other components |
-| `--tpl-rule-strong` | `var(--gray)` = `#5F5F5F` | 8 other components |
-| `--tpl-rule-width` | `1px` | 25 other components |
-| `--tpl-space-2xs` | `0.25rem` | 16 other components |
-| `--tpl-space-lg` | `1.5rem` | 12 other components |
-| `--tpl-space-md` | `1rem` | 18 other components |
-| `--tpl-space-xs` | `0.5rem` | 20 other components |
-| `--tpl-surface` | `var(--lightgray)` = `#DDDDDD` | 6 other components |
-| `--tpl-surface-tint` | `var(--highlight)` = `rgba(42, 78, 108, 0.10)` | 14 other components |
-| `--tpl-text-sm` | `0.875rem` | 20 other components |
+| `--tpl-radius-md` | `8px` | 16 other components |
+| `--tpl-surface` | `var(--lightgray)` = `#DDDDDD` | 7 other components |
 
-*This table is generated: it is read out of the stylesheets rather than kept by hand.*
+These 11 variables are set by the theme “QuartzHub Basis”, in Obsidian's names. They too are under *Styles → Variables*; a new value goes into the theme and so applies in Obsidian as well.
+
+| Variable | Value |
+| --- | --- |
+| `--embed-background` | `var(--background-modifier-hover)` = `rgba(42, 78, 108, 0.10)` |
+| `--embed-border-start` | `2px dashed var(--text-faint)` |
+| `--table-border-color` | `var(--background-modifier-border)` = `#DDDDDD` |
+| `--table-cell-vertical-alignment` | `top` |
+| `--table-header-color` | `var(--h2-color)` = `#17171A` |
+| `--table-header-font` | `var(--h2-font, inherit)` |
+| `--table-header-size` | `1em` |
+| `--table-header-weight` | `600` |
+| `--table-line-height` | `var(--line-height-normal)` = `1.6` |
+| `--table-text-size` | `1em` |
+| `--table-white-space` | `normal` |
+
+*These tables are generated: they are read out of the stylesheets and the theme rather than kept by hand.*
 <!-- QuartzControl:variables:end -->

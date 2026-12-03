@@ -152,8 +152,8 @@ Markdown in HTML. Man kann HTML auch direkt in eine Notiz schreiben. →
 ### Kontrast
 
 Das Helligkeitsverhältnis zwischen Text und Grund, geschrieben als 4,5:1. WCAG verlangt für
-normalen Text mindestens 4,5:1, für große Schrift 3:1. Diese Vorlage misst 93 Paare bei jedem
-Lauf. → [[6-anpassen/02-farben-und-kontrast|6.2 – Farben und Kontrast]]
+normalen Text mindestens 4,5:1, für große Schrift 3:1. In dieser Vorlage sind 93 Paare
+gemessen. → [[6-anpassen/02-farben-und-kontrast|6.2 – Farben und Kontrast]]
 
 ### Layout
 

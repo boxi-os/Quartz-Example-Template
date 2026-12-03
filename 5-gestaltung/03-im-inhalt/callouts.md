@@ -26,9 +26,9 @@ Gemessen gegen den hellen Grund dieser Vorlage scheitern **elf von dreizehn** an
 
 ## In dieser Vorlage
 
-Alle dreizehn sind neu gesetzt, **je Modus einmal**, und werden bei jedem Lauf zweifach gemessen:
-gegen den Seitengrund und gegen die eigene getönte Fläche. Der Farbton bleibt erhalten — Blau bleibt
-Blau —, damit der Typ weiterhin an der Farbe erkennbar ist.
+Alle dreizehn sind neu gesetzt, **je Modus einmal**, und zweifach gemessen: gegen den Seitengrund
+und gegen die eigene getönte Fläche. Der knappste Wert ist 4,68 : 1 (`info` im hellen Modus). Der
+Farbton bleibt erhalten — Blau bleibt Blau —, damit der Typ weiterhin an der Farbe erkennbar ist.
 
 Dazu drei Struktur-Entscheidungen:
 
@@ -37,47 +37,50 @@ Dazu drei Struktur-Entscheidungen:
   Typfarbe.
 - **Verschachtelte Callouts** geben ihren Rahmen auf und behalten nur den Balken.
 
-Die Prüfung liest die Farben **aus dem [[7-nachschlagen/01-glossar#Stylesheet|Stylesheet]]**, nicht aus einer Kopie in der Konfiguration.
-Ein Wert, der hier geändert wird, wird auch hier gemessen.
+Farben, Balken und Fläche kommen aus dem Theme „QuartzHub Basis“, in Obsidians Namen:
+`--callout-tip` gehört zu `tip`, `--callout-default` zu `note`, `--callout-summary` zu `abstract`,
+`--callout-fail` zu `failure` und `--callout-error` zu `danger`. Mit demselben Theme im
+[[7-nachschlagen/01-glossar#Vault|Vault]] sehen die Callouts in Obsidian genauso aus. Im [[7-nachschlagen/01-glossar#Stylesheet|Stylesheet]] `callouts.scss` steht nur
+noch, was es allein auf der Website gibt: das Falten.
 
 <!-- QuartzControl:variables:start -->
 ## Welche Variablen hier greifen
 
-Diese 31 Variablen liest der Abschnitt `body-callouts` in `callouts.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
+Diese 5 Variablen liest der Abschnitt `body-callouts` in `callouts.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |
-| `--bg` | im Stylesheet gesetzt (`callouts.scss`) | nur hier |
-| `--border` | im Stylesheet gesetzt (`callouts.scss`) | nur hier |
-| `--callout-tint` | im Stylesheet gesetzt (`callouts.scss`) | nur hier |
-| `--color` | — | nur hier |
-| `--darkgray` | `#333333` · dunkel `#DDDDDD` | 18 weitere Komponenten |
-| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 15 weitere Komponenten |
+| `--callout-color` | — | nur hier |
 | `--icon-chevron` | im Stylesheet gesetzt (`foundation.scss`) | 6.4 – Variablen |
-| `--light` | `#FCFCFA` · dunkel `#16171A` | 14 weitere Komponenten |
-| `--tpl-accent-bar` | `3px` | 6 weitere Komponenten |
-| `--tpl-callout-abstract` | `#0369A1` · dunkel `#67C7EF` | nur hier |
-| `--tpl-callout-bug` | `#A21D62` · dunkel `#FF9BC8` | nur hier |
-| `--tpl-callout-danger` | `#B02020` · dunkel `#FF9C93` | nur hier |
-| `--tpl-callout-example` | `#6D28D9` · dunkel `#C3A6F7` | nur hier |
-| `--tpl-callout-failure` | `#B02020` · dunkel `#FF9C93` | nur hier |
-| `--tpl-callout-info` | `#0E7490` · dunkel `#5AC8DE` | nur hier |
-| `--tpl-callout-note` | `#1D4ED8` · dunkel `#93B8FF` | nur hier |
-| `--tpl-callout-question` | `#8A5A00` · dunkel `#E8C25E` | nur hier |
-| `--tpl-callout-quote` | `var(--secondary)` = `#1463A3` | nur hier |
-| `--tpl-callout-success` | `#136B34` · dunkel `#6DD68F` | nur hier |
-| `--tpl-callout-tip` | `#0F766E` · dunkel `#5AD3BC` | nur hier |
-| `--tpl-callout-todo` | `#0E7490` · dunkel `#5AC8DE` | nur hier |
-| `--tpl-callout-warning` | `#9A4B06` · dunkel `#F0A868` | nur hier |
-| `--tpl-focus-offset` | `2px` | Explorer, 6.4 – Variablen |
-| `--tpl-focus-width` | `2px` | Explorer, 6.4 – Variablen |
+| `--tpl-focus-offset` | `2px` | 3 weitere Komponenten |
+| `--tpl-focus-width` | `2px` | 3 weitere Komponenten |
 | `--tpl-motion` | `150ms ease` | 13 weitere Komponenten |
-| `--tpl-radius-md` | `8px` | 17 weitere Komponenten |
-| `--tpl-radius-sm` | `4px` | 10 weitere Komponenten |
-| `--tpl-rule-width` | `1px` | 25 weitere Komponenten |
-| `--tpl-space-lg` | `1.5rem` | 12 weitere Komponenten |
-| `--tpl-space-md` | `1rem` | 18 weitere Komponenten |
-| `--tpl-space-xs` | `0.5rem` | 20 weitere Komponenten |
 
-*Diese Tabelle ist erzeugt: Sie wird aus den Stylesheets gelesen, nicht von Hand gepflegt.*
+Diese 21 Variablen setzt das Theme „QuartzHub Basis“, in Obsidians Namen. Auch sie stehen unter *Stile → Variablen*; ein neuer Wert kommt ins Theme und gilt damit auch in Obsidian.
+
+| Variable | Wert |
+| --- | --- |
+| `--callout-blend-mode` | `normal` |
+| `--callout-bug` | `#A21D62` · dunkel `#FF9BC8` |
+| `--callout-content-padding` | `0 var(--size-4-4) var(--size-4-2)` |
+| `--callout-default` | `#1D4ED8` · dunkel `#93B8FF` |
+| `--callout-error` | `#B02020` · dunkel `#FF9C93` |
+| `--callout-example` | `#6D28D9` · dunkel `#C3A6F7` |
+| `--callout-fail` | `#B02020` · dunkel `#FF9C93` |
+| `--callout-important` | `#0E7490` · dunkel `#5AC8DE` |
+| `--callout-info` | `#0E7490` · dunkel `#5AC8DE` |
+| `--callout-padding` | `var(--size-4-2) var(--size-4-4)` |
+| `--callout-question` | `#8A5A00` · dunkel `#E8C25E` |
+| `--callout-quote` | `var(--text-accent)` = `#1463A3` |
+| `--callout-radius` | `var(--radius-m)` |
+| `--callout-success` | `#136B34` · dunkel `#6DD68F` |
+| `--callout-summary` | `#0369A1` · dunkel `#67C7EF` |
+| `--callout-tip` | `#0F766E` · dunkel `#5AD3BC` |
+| `--callout-title-padding` | `var(--size-4-2) var(--size-4-4)` |
+| `--callout-title-weight` | `600` |
+| `--callout-todo` | `#0E7490` · dunkel `#5AC8DE` |
+| `--callout-warning` | `#9A4B06` · dunkel `#F0A868` |
+| `--qh-callout-tint` | `8%` · dunkel `12%` |
+
+*Diese Tabellen sind erzeugt: Sie werden aus den Stylesheets und dem Theme gelesen, nicht von Hand gepflegt.*
 <!-- QuartzControl:variables:end -->

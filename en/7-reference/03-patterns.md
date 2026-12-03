@@ -26,10 +26,10 @@ these, so that it fits the rest.
    demands 3:1 there.
 4. **Everything you tap is at least 44 px** (`--tpl-target`). WCAG demands 24; 44 is the size at
    which nobody has to aim.
-5. **Two line heights, not one.** 1.65 for body text, 1.45 for everything in small type — the
+5. **Two line heights, not one.** 1.6 for body text, a fixed 1.4 rem for everything in small type — the
    sidebars and the footer. The same spacing at a smaller size tears a paragraph into single lines.
 6. **A hovered link** turns accent-coloured and underlined, with the underline set lower. The same
-   gesture in eight stylesheets, the same value from one variable.
+   gesture everywhere around the note, the same value from one variable.
 7. **All fold-out chevrons are the same chevron** from the Lucide set — in the explorer, in the
    table of contents, in the collapsible [[en/7-reference/01-glossary#Layout box|layout box]].
 8. **What overflows scrolls within itself** and fades out softly at the edge instead of making the

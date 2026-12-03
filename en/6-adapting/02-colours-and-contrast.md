@@ -37,15 +37,15 @@ missed — a link inside a [[en/7-reference/01-glossary#Callout|callout]] or a c
 
 ## What is measured
 
-**93 pairs**, on every run: every text-on-ground combination in both modes, the alpha colours
+**93 pairs**: every text-on-ground combination in both modes, the alpha colours
 computed over the ground, all thirteen [[en/7-reference/01-glossary#Callout|callout]] colours against the ground *and* against their own
-tinted surface, and since 2026-09-05 the five corrected colours of the syntax theme against the code
+tinted surface, and the five corrected colours of the syntax theme against the code
 block's surface. The tightest value is 4.61:1 against a threshold of 4.5 — the hovered link on a
 card, and that is exactly what `tertiary` was darkened once more for on 2026-09-09.
 
-The three checks read their values from different files but on the same principle: from
-`palette.mjs`, from `callouts.scss` and from `content.scss` — always from what ships, never
-from a second list that can be forgotten.
+What is measured is what ships: the palette from *Styles → Basics*, the callout and code colours from
+the theme “QuartzHub Basis”. QuartzHub itself checks no contrast; whoever changes one of these colours
+measures it themselves.
 
 ## The one exception, and where it leads
 

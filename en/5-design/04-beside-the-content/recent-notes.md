@@ -76,16 +76,16 @@ These 13 variables are read by the section `aside-recent-notes` in `components-n
 | Variable | Value | also applies to |
 | --- | --- | --- |
 | `--bodyFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 3 other components |
-| `--darkgray` | `#333333` · dark `#DDDDDD` | 18 other components |
-| `--gray` | `#5F5F5F` · dark `#A1A1A1` | 22 other components |
-| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 15 other components |
+| `--darkgray` | `#333333` · dark `#DDDDDD` | 16 other components |
+| `--gray` | `#5F5F5F` · dark `#A1A1A1` | 21 other components |
+| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 12 other components |
 | `--secondary` | `#1463A3` · dark `#699DC3` | 19 other components |
-| `--tpl-leading-snug` | `1.4rem` | 4 other components |
-| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 19 other components |
-| `--tpl-rule-width` | `1px` | 25 other components |
-| `--tpl-space-2xs` | `0.25rem` | 16 other components |
-| `--tpl-space-xs` | `0.5rem` | 20 other components |
-| `--tpl-text-sm` | `0.875rem` | 20 other components |
+| `--tpl-leading-snug` | `1.4rem` | 5 other components |
+| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 18 other components |
+| `--tpl-rule-width` | `1px` | 23 other components |
+| `--tpl-space-2xs` | `0.25rem` | 14 other components |
+| `--tpl-space-xs` | `0.5rem` | 17 other components |
+| `--tpl-text-sm` | `0.875rem` | 18 other components |
 | `--tpl-text-xs` | `0.78rem` | 10 other components |
 | `--tpl-tracking-label` | `0.08em` | 9 other components |
 

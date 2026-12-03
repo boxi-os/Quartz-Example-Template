@@ -56,18 +56,18 @@ These 14 variables are read by the section `page-canvas` in `pages.scss`. They c
 | --- | --- | --- |
 | `--bodyFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 3 other components |
 | `--dark` | `#17171A` · dark `#FCFCFA` | 13 other components |
-| `--darkgray` | `#333333` · dark `#DDDDDD` | 18 other components |
-| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 15 other components |
-| `--light` | `#FCFCFA` · dark `#16171A` | 14 other components |
+| `--darkgray` | `#333333` · dark `#DDDDDD` | 16 other components |
+| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 12 other components |
+| `--light` | `#FCFCFA` · dark `#16171A` | 11 other components |
 | `--secondary` | `#1463A3` · dark `#699DC3` | 19 other components |
 | `--tpl-motion` | `150ms ease` | 13 other components |
-| `--tpl-radius-md` | `8px` | 17 other components |
-| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 19 other components |
-| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 11 other components |
-| `--tpl-rule-width` | `1px` | 25 other components |
-| `--tpl-surface-tint` | `var(--highlight)` = `rgba(42, 78, 108, 0.10)` | 14 other components |
-| `--tpl-target` | `44px` | 12 other components |
-| `--tpl-text-sm` | `0.875rem` | 20 other components |
+| `--tpl-radius-md` | `8px` | 16 other components |
+| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 18 other components |
+| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 12 other components |
+| `--tpl-rule-width` | `1px` | 23 other components |
+| `--tpl-surface-tint` | `var(--highlight)` = `rgba(42, 78, 108, 0.10)` | 13 other components |
+| `--tpl-target` | `44px` | 13 other components |
+| `--tpl-text-sm` | `0.875rem` | 18 other components |
 
 *This table is generated: it is read out of the stylesheets rather than kept by hand.*
 <!-- QuartzControl:variables:end -->

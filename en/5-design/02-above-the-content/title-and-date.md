@@ -16,7 +16,9 @@ translationKey: gestaltung/ueber-dem-inhalt/titel-und-datum
 lines are balanced rather than filled (`text-wrap: balance`): a title is skimmed, not read line by
 line, and one that wraps after four words looks like an oversight.
 
-On narrow screens it drops one step — at 390 px the full size would be half the screen.
+On narrow screens it drops one step — at 390 px the full size would be half the screen. All of this
+stands in the theme “QuartzHub Basis” and in Obsidian applies to the title above the note as well. A
+value of your own for `--inline-title-size` replaces both steps, the smaller one too.
 
 ## Date and reading time
 
@@ -50,17 +52,24 @@ date* [[en/7-reference/01-glossary#Plugin|plugin]].
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 7 variables are read by the section `meta-title-and-date` in `content.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
+These 5 variables are read by the beginning of `content.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |
-| `--gray` | `#5F5F5F` · dark `#A1A1A1` | 22 other components |
-| `--tpl-rule-strong` | `var(--gray)` = `#5F5F5F` | 8 other components |
-| `--tpl-space-2xs` | `0.25rem` | 16 other components |
-| `--tpl-space-xs` | `0.5rem` | 20 other components |
-| `--tpl-text-2xl` | `1.75rem` | 6.4 – Variables |
-| `--tpl-text-3xl` | `2.25rem` | 6.4 – Variables, Error page |
-| `--tpl-text-sm` | `0.875rem` | 20 other components |
+| `--gray` | `#5F5F5F` · dark `#A1A1A1` | 21 other components |
+| `--tpl-rule-strong` | `var(--gray)` = `#5F5F5F` | 6 other components |
+| `--tpl-space-2xs` | `0.25rem` | 14 other components |
+| `--tpl-space-xs` | `0.5rem` | 17 other components |
+| `--tpl-text-sm` | `0.875rem` | 18 other components |
 
-*This table is generated: it is read out of the stylesheets rather than kept by hand.*
+These 4 variables are set by the theme “QuartzHub Basis”, in Obsidian's names. They too are under *Styles → Variables*; a new value goes into the theme and so applies in Obsidian as well.
+
+| Variable | Value |
+| --- | --- |
+| `--inline-title-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--inline-title-margin-bottom` | `var(--size-4-2)` |
+| `--inline-title-size` | `2.25em` |
+| `--inline-title-weight` | `700` |
+
+*These tables are generated: they are read out of the stylesheets and the theme rather than kept by hand.*
 <!-- QuartzControl:variables:end -->

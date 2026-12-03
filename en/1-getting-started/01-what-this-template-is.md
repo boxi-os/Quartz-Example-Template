@@ -39,19 +39,19 @@ tablet and smartphone stands under [[en/6-adapting/05-page-grids|6.5 – Page gr
 ### 2. Colours are measured
 
 [[en/7-reference/01-glossary#Contrast|Contrast]] is the ratio of brightness between text and ground. The guideline for accessible
-websites, [[en/7-reference/01-glossary#WCAG|WCAG]], demands at least 4.5:1 for normal text. This template measures 93 colour pairs in
-light and dark on every run — every text-on-ground combination, the thirteen [[en/7-reference/01-glossary#Callout|callout]] colours, the
-colours of the code syntax theme — and stops if one of them falls below. Quartz's own colours do
+websites, [[en/7-reference/01-glossary#WCAG|WCAG]], demands at least 4.5:1 for normal text. In this template 93 colour pairs are
+measured in light and dark — every text-on-ground combination, the thirteen [[en/7-reference/01-glossary#Callout|callout]] colours, the
+colours of the code syntax theme — and none of them falls below. Quartz's own colours do
 not pass this check: of its thirteen callout types, eleven fail in light mode. That is why they are
 restated here. More under [[en/6-adapting/02-colours-and-contrast|6.2 – Colours and contrast]].
 
 ### 3. No stylesheet sets a colour or a measure itself
 
-Colours and measures stand in 70 variables, not in the stylesheets. That is not cosmetics: after
+Colours and measures stand in variables, not in the stylesheets: 61 of our own for everything around
+the note, Obsidian's variables in the theme “QuartzHub Basis” for the note itself. That is not cosmetics: after
 applying it, variables stay editable in QuartzHub under *Styles → Variables*; a value that stands in
 a stylesheet file does not. What does stand as a number in a file is named and justified — the
-callout and syntax colours, because they mean a status and are not a palette; the hairlines; and
-the [[en/7-reference/01-glossary#Breakpoint|breakpoints]], because a [[en/7-reference/01-glossary#Media query|media query]] cannot read a variable. More under
+hairlines; the few colours in whose place no variable can stand; and the [[en/7-reference/01-glossary#Breakpoint|breakpoints]], because a [[en/7-reference/01-glossary#Media query|media query]] cannot read a variable. More under
 [[en/6-adapting/04-variables|6.4 – Variables]].
 
 ## What the template does not contain

@@ -81,35 +81,39 @@ failed on a sum: the seven chapter names are about 880 px wide together, and the
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 27 variables are read by the section `nav-navigations` in `plugin-navigations.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
+These 31 variables are read by the section `nav-navigations` in `plugin-navigations.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |
-| `--gray` | `#5F5F5F` · dark `#A1A1A1` | 22 other components |
-| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 15 other components |
-| `--light` | `#FCFCFA` · dark `#16171A` | 14 other components |
-| `--tpl-accent-bar` | `3px` | 6 other components |
+| `--gray` | `#5F5F5F` · dark `#A1A1A1` | 21 other components |
+| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 12 other components |
+| `--tpl-accent-bar` | `3px` | 5 other components |
 | `--tpl-backdrop` | `rgba(0, 0, 0, 0.3)` | The explorer |
 | `--tpl-backdrop-blur` | `4px` | The explorer |
+| `--tpl-col-left-bg` | `var(--light)` = `#FCFCFA` | 6.4 – Variables, The explorer |
 | `--tpl-drawer-width` | `min(86vw, 340px)` | The explorer |
-| `--tpl-header-h` | set in the stylesheet (`layout.scss`) | The explorer, 6.4 – Variables |
+| `--tpl-header-bg` | `var(--light)` = `#FCFCFA` | The header, The explorer |
+| `--tpl-header-h` | set in the stylesheet (`layout.scss`) | 6.4 – Variables, The explorer |
 | `--tpl-icon` | `1.1rem` | 3 other components |
 | `--tpl-icon-sm` | `0.95rem` | 3 other components |
 | `--tpl-indent` | `0.85rem` | The explorer, Table of contents |
-| `--tpl-leading-normal` | `1.6` | 6.4 – Variables |
+| `--tpl-leading-normal` | `1.6` | 6.4 – Variables, plugin-forms |
 | `--tpl-motion` | `150ms ease` | 13 other components |
-| `--tpl-radius-md` | `8px` | 17 other components |
-| `--tpl-radius-sm` | `4px` | 10 other components |
-| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 19 other components |
-| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 11 other components |
-| `--tpl-rule-width` | `1px` | 25 other components |
+| `--tpl-radius-md` | `8px` | 16 other components |
+| `--tpl-radius-sm` | `4px` | 8 other components |
+| `--tpl-rail-bg` | `var(--tpl-col-left-bg)` | only here |
+| `--tpl-rail-open-width` | `min(20rem, 100vw)` | only here |
+| `--tpl-rail-width` | `3.5rem` | only here |
+| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 18 other components |
+| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 12 other components |
+| `--tpl-rule-width` | `1px` | 23 other components |
 | `--tpl-shadow` | `0 6px 24px rgba(23, 23, 26, 0.10)` · dark `0 6px 24px rgba(0, 0, 0, 0.55)` | 5 other components |
-| `--tpl-space-2xs` | `0.25rem` | 16 other components |
-| `--tpl-space-lg` | `1.5rem` | 12 other components |
-| `--tpl-space-md` | `1rem` | 18 other components |
-| `--tpl-space-xs` | `0.5rem` | 20 other components |
-| `--tpl-target` | `44px` | 12 other components |
-| `--tpl-text-sm` | `0.875rem` | 20 other components |
+| `--tpl-space-2xs` | `0.25rem` | 14 other components |
+| `--tpl-space-lg` | `1.5rem` | 11 other components |
+| `--tpl-space-md` | `1rem` | 16 other components |
+| `--tpl-space-xs` | `0.5rem` | 17 other components |
+| `--tpl-target` | `44px` | 13 other components |
+| `--tpl-text-sm` | `0.875rem` | 18 other components |
 | `--tpl-text-xs` | `0.78rem` | 10 other components |
 | `--tpl-tracking-label` | `0.08em` | 9 other components |
 

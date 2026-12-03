@@ -27,9 +27,14 @@ Diese Tabellen sind erzeugt, nicht von Hand gepflegt; sie können den Stylesheet
 widersprechen.
 
 Ein **Stylesheet** ist die Datei, in der das Aussehen beschrieben ist — in der Sprache [[7-nachschlagen/01-glossar#CSS und SCSS|CSS]], hier in
-ihrer Erweiterung [[7-nachschlagen/01-glossar#CSS und SCSS|SCSS]]. Diese Vorlage hat zwölf davon — eins fürs Layout, eins für den Inhalt, eins für die Callouts, eins je Art von Komponente und eins je eigenem Plugin —, und jede Seite hier nennt
+ihrer Erweiterung [[7-nachschlagen/01-glossar#CSS und SCSS|SCSS]]. Diese Vorlage hat dreizehn davon — eins fürs Layout, eins für den Inhalt, eins für die Callouts, eins je Art von Komponente und eins je eigenem Plugin —, und jede Seite hier nennt
 den Abschnitt, in dem ihre Komponente steht. Ändern lassen sie sich in QuartzHub unter *Stile → Eigenes CSS*; wann das nötig ist
 und wann eine Variable reicht, steht in [[6-anpassen/01-etwas-aendern|6.1 – Etwas ändern]].
+
+Wie die Notiz selbst aussieht — Überschriften, Listen, Tabellen, Code, Callouts —, sagt das **Theme**
+„QuartzHub Basis“ im Ordner `themes/` des Projekts. Es hat das Format eines Obsidian-Themes; mit ihm im
+[[7-nachschlagen/01-glossar#Vault|Vault]] sieht eine Notiz in Obsidian aus wie auf der Website. Seine Variablen stehen auf den Seiten in
+[[5-gestaltung/03-im-inhalt/index|5.3 – Im Inhalt]].
 
 ## Die Abschnitte
 
@@ -51,5 +56,5 @@ Schriften, Variablen, Seitenraster, [[7-nachschlagen/01-glossar#Barrierefreiheit
 
 1. **Die Breite entscheidet das Raster** — der [[7-nachschlagen/01-glossar#Frame|Frame]], an einer Stelle, nicht zusätzlich der Absatz.
 2. **Farben sind gemessen.** 93 Paare, alle über der WCAG-Schwelle, in beiden Modi.
-3. **Farbe und Maß stehen nicht in den Stylesheets**, sondern in 70 Variablen, die in QuartzHub
+3. **Farbe und Maß stehen nicht in den Stylesheets**, sondern in Variablen, die in QuartzHub
    bearbeitbar bleiben. Was doch literal dasteht, ist benannt und begründet.

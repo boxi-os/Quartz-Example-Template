@@ -51,7 +51,7 @@ Diese Variable liest `a11y.scss`. Ändern lässt sie sich in QuartzHub unter *St
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |
-| `--light` | `#FCFCFA` · dunkel `#16171A` | 14 weitere Komponenten |
+| `--light` | `#FCFCFA` · dunkel `#16171A` | 11 weitere Komponenten |
 
 *Diese Tabelle ist erzeugt: Sie wird aus den Stylesheets gelesen, nicht von Hand gepflegt.*
 <!-- QuartzControl:variables:end -->

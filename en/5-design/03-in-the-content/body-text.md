@@ -23,11 +23,17 @@ a font size of 1 rem, about 70 characters.
 > second has to be pulled along on every change to the frame. The decision now lies in the grid
 > alone.
 
+## Where the rules come from
+
+Headings, paragraphs, links, lists and quotes are styled by the theme “QuartzHub Basis”. It lies in
+the project under `themes/QuartzHub Basis/`, has the format of an Obsidian theme and applies in the
+[[en/7-reference/01-glossary#Vault|vault]] just the same. `content.scss` only holds what exists on the website alone.
+
 ## Headings
 
-Six levels, but only four sizes. Levels 5 and 6 switch to capitals and letter-spacing, because a
-difference of one pixel is not information. The space sits **above** the heading, never below — the
-gap says what belongs to the heading.
+Six levels, but only four are larger than the text. Levels 5 and 6 switch to capitals and
+letter-spacing, because a difference of one pixel is not information. There is more space **above**
+the heading than below — the gap says what belongs to the heading.
 
 ## Links
 
@@ -47,39 +53,71 @@ dark mode. Both are measured against the text colour.
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 29 variables are read by the section `body-content` in `content.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
+These 4 variables are read by the section `body-content` in `content.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |
-| `--dark` | `#17171A` · dark `#FCFCFA` | 13 other components |
-| `--darkgray` | `#333333` · dark `#DDDDDD` | 18 other components |
-| `--gray` | `#5F5F5F` · dark `#A1A1A1` | 22 other components |
-| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 15 other components |
-| `--icon-task-cancelled` | set in the stylesheet (`foundation.scss`) | only here |
-| `--icon-task-doing` | set in the stylesheet (`foundation.scss`) | only here |
-| `--icon-task-done` | set in the stylesheet (`foundation.scss`) | only here |
-| `--icon-task-forwarded` | set in the stylesheet (`foundation.scss`) | only here |
-| `--icon-task-open` | set in the stylesheet (`foundation.scss`) | only here |
-| `--icon-task-question` | set in the stylesheet (`foundation.scss`) | only here |
-| `--secondary` | `#1463A3` · dark `#699DC3` | 19 other components |
-| `--tertiary` | `#196B6B` · dark `#2CAFAD` | 2.9 – Diagrams, The instances |
-| `--textHighlight` | `rgba(226, 189, 92, 0.55)` · dark `rgba(140, 184, 218, 0.30)` | Search results |
-| `--tpl-accent-bar` | `3px` | 6 other components |
-| `--tpl-motion` | `150ms ease` | 13 other components |
-| `--tpl-radius-md` | `8px` | 17 other components |
-| `--tpl-radius-sm` | `4px` | 10 other components |
-| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 19 other components |
-| `--tpl-rule-strong` | `var(--gray)` = `#5F5F5F` | 8 other components |
-| `--tpl-rule-width` | `1px` | 25 other components |
-| `--tpl-space-2xs` | `0.25rem` | 16 other components |
-| `--tpl-space-lg` | `1.5rem` | 12 other components |
-| `--tpl-space-md` | `1rem` | 18 other components |
-| `--tpl-space-sm` | `0.75rem` | 10 other components |
-| `--tpl-space-xl` | `2.5rem` | 5 other components |
-| `--tpl-space-xs` | `0.5rem` | 20 other components |
-| `--tpl-surface-tint` | `var(--highlight)` = `rgba(42, 78, 108, 0.10)` | 14 other components |
-| `--tpl-text-sm` | `0.875rem` | 20 other components |
-| `--tpl-underline-offset` | `0.18em` | 6 other components |
+| `--codeFont` | `"Noto Sans Mono", ui-monospace, SFMono-Re…` | 5 other components |
+| `--gray` | `#5F5F5F` · dark `#A1A1A1` | 21 other components |
+| `--highlight` | `rgba(42, 78, 108, 0.10)` · dark `rgba(140, 184, 218, 0.12)` | only here |
+| `--tpl-space-lg` | `1.5rem` | 11 other components |
 
-*This table is generated: it is read out of the stylesheets rather than kept by hand.*
+These 52 variables are set by the theme “QuartzHub Basis”, in Obsidian's names. They too are under *Styles → Variables*; a new value goes into the theme and so applies in Obsidian as well.
+
+| Variable | Value |
+| --- | --- |
+| `--blockquote-background-color` | `var(--background-modifier-hover)` = `rgba(42, 78, 108, 0.10)` |
+| `--blockquote-border-color` | `var(--text-accent)` = `#1463A3` |
+| `--blockquote-border-thickness` | `3px` |
+| `--blockquote-color` | `var(--text-normal)` = `#333333` |
+| `--blockquote-font-style` | `normal` |
+| `--bold-color` | `var(--h1-color)` = `#17171A` |
+| `--checklist-done-color` | `var(--text-muted)` = `#5F5F5F` |
+| `--file-line-width` | `700px` |
+| `--footnote-size` | `0.875em` |
+| `--h1-letter-spacing` | `-0.011em` |
+| `--h1-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h1-size` | `2.25em` |
+| `--h1-weight` | `600` |
+| `--h2-letter-spacing` | `-0.011em` |
+| `--h2-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h2-size` | `1.75em` |
+| `--h2-weight` | `600` |
+| `--h3-letter-spacing` | `-0.011em` |
+| `--h3-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h3-size` | `1.4em` |
+| `--h3-weight` | `600` |
+| `--h4-letter-spacing` | `-0.011em` |
+| `--h4-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h4-size` | `1.15em` |
+| `--h4-weight` | `600` |
+| `--h5-letter-spacing` | `0.06em` |
+| `--h5-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h5-size` | `1em` |
+| `--h5-weight` | `700` |
+| `--h6-letter-spacing` | `0.08em` |
+| `--h6-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h6-size` | `0.875em` |
+| `--h6-weight` | `700` |
+| `--heading-spacing` | `2.5rem` |
+| `--hr-color` | `var(--background-modifier-border)` = `#DDDDDD` |
+| `--hr-thickness` | `1px` |
+| `--line-height-normal` | `1.6` |
+| `--line-height-tight` | `1.25` |
+| `--link-decoration` | `underline` |
+| `--link-decoration-hover` | `underline` |
+| `--link-decoration-thickness` | `1px` |
+| `--link-external-decoration` | `underline` |
+| `--link-external-decoration-hover` | `underline` |
+| `--link-unresolved-color` | `var(--text-muted)` = `#5F5F5F` |
+| `--link-unresolved-decoration-color` | `currentColor` |
+| `--link-unresolved-decoration-style` | `dotted` |
+| `--link-unresolved-opacity` | `0.5` |
+| `--link-weight` | `600` |
+| `--list-indent` | `var(--size-4-6)` |
+| `--list-marker-color` | `var(--text-muted)` = `#5F5F5F` |
+| `--list-spacing` | `var(--size-4-1)` |
+| `--p-spacing` | `1.5rem` |
+
+*These tables are generated: they are read out of the stylesheets and the theme rather than kept by hand.*
 <!-- QuartzControl:variables:end -->

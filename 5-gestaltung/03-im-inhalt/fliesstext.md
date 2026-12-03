@@ -23,11 +23,17 @@ Absatz. Der [[7-nachschlagen/01-glossar#Frame|Frame]] gibt dem Inhalt sechs von 
 > Zeilenlänge — und bei jeder Änderung am Frame nachgezogen werden muss. Die Entscheidung liegt
 > jetzt nur noch im Raster.
 
+## Woher die Regeln kommen
+
+Überschriften, Absätze, Links, Listen und Zitate gestaltet das Theme „QuartzHub Basis“. Es liegt im
+Projekt unter `themes/QuartzHub Basis/`, hat das Format eines Obsidian-Themes und gilt im [[7-nachschlagen/01-glossar#Vault|Vault]]
+genauso. In `content.scss` steht nur noch, was es allein auf der Website gibt.
+
 ## Überschriften
 
-Sechs Ebenen, aber nur vier Größen. Ebene 5 und 6 wechseln zu Versalien und Sperrung, weil ein
-Unterschied von einem Pixel keine Information ist. Der Abstand liegt **über** der Überschrift, nie
-darunter — die Lücke sagt, was zur Überschrift gehört.
+Sechs Ebenen, aber nur vier sind größer als der Text. Ebene 5 und 6 wechseln zu Versalien und
+Sperrung, weil ein Unterschied von einem Pixel keine Information ist. **Über** der Überschrift ist
+mehr Abstand als darunter — die Lücke sagt, was zur Überschrift gehört.
 
 ## Links
 
@@ -49,39 +55,71 @@ Transparenz. Beide sind gegen die Textfarbe gemessen.
 <!-- QuartzControl:variables:start -->
 ## Welche Variablen hier greifen
 
-Diese 29 Variablen liest der Abschnitt `body-content` in `content.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
+Diese 4 Variablen liest der Abschnitt `body-content` in `content.scss`. Ändern lassen sie sich in QuartzHub unter *Stile → Variablen* — ohne eine Zeile CSS.
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |
-| `--dark` | `#17171A` · dunkel `#FCFCFA` | 13 weitere Komponenten |
-| `--darkgray` | `#333333` · dunkel `#DDDDDD` | 18 weitere Komponenten |
-| `--gray` | `#5F5F5F` · dunkel `#A1A1A1` | 22 weitere Komponenten |
-| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 15 weitere Komponenten |
-| `--icon-task-cancelled` | im Stylesheet gesetzt (`foundation.scss`) | nur hier |
-| `--icon-task-doing` | im Stylesheet gesetzt (`foundation.scss`) | nur hier |
-| `--icon-task-done` | im Stylesheet gesetzt (`foundation.scss`) | nur hier |
-| `--icon-task-forwarded` | im Stylesheet gesetzt (`foundation.scss`) | nur hier |
-| `--icon-task-open` | im Stylesheet gesetzt (`foundation.scss`) | nur hier |
-| `--icon-task-question` | im Stylesheet gesetzt (`foundation.scss`) | nur hier |
-| `--secondary` | `#1463A3` · dunkel `#699DC3` | 19 weitere Komponenten |
-| `--tertiary` | `#196B6B` · dunkel `#2CAFAD` | 2.9 – Diagramme, Die Instanzen |
-| `--textHighlight` | `rgba(226, 189, 92, 0.55)` · dunkel `rgba(140, 184, 218, 0.30)` | Suchergebnisse |
-| `--tpl-accent-bar` | `3px` | 6 weitere Komponenten |
-| `--tpl-motion` | `150ms ease` | 13 weitere Komponenten |
-| `--tpl-radius-md` | `8px` | 17 weitere Komponenten |
-| `--tpl-radius-sm` | `4px` | 10 weitere Komponenten |
-| `--tpl-rule` | `var(--lightgray)` = `#DDDDDD` | 19 weitere Komponenten |
-| `--tpl-rule-strong` | `var(--gray)` = `#5F5F5F` | 8 weitere Komponenten |
-| `--tpl-rule-width` | `1px` | 25 weitere Komponenten |
-| `--tpl-space-2xs` | `0.25rem` | 16 weitere Komponenten |
-| `--tpl-space-lg` | `1.5rem` | 12 weitere Komponenten |
-| `--tpl-space-md` | `1rem` | 18 weitere Komponenten |
-| `--tpl-space-sm` | `0.75rem` | 10 weitere Komponenten |
-| `--tpl-space-xl` | `2.5rem` | 5 weitere Komponenten |
-| `--tpl-space-xs` | `0.5rem` | 20 weitere Komponenten |
-| `--tpl-surface-tint` | `var(--highlight)` = `rgba(42, 78, 108, 0.10)` | 14 weitere Komponenten |
-| `--tpl-text-sm` | `0.875rem` | 20 weitere Komponenten |
-| `--tpl-underline-offset` | `0.18em` | 6 weitere Komponenten |
+| `--codeFont` | `"Noto Sans Mono", ui-monospace, SFMono-Re…` | 5 weitere Komponenten |
+| `--gray` | `#5F5F5F` · dunkel `#A1A1A1` | 21 weitere Komponenten |
+| `--highlight` | `rgba(42, 78, 108, 0.10)` · dunkel `rgba(140, 184, 218, 0.12)` | nur hier |
+| `--tpl-space-lg` | `1.5rem` | 11 weitere Komponenten |
 
-*Diese Tabelle ist erzeugt: Sie wird aus den Stylesheets gelesen, nicht von Hand gepflegt.*
+Diese 52 Variablen setzt das Theme „QuartzHub Basis“, in Obsidians Namen. Auch sie stehen unter *Stile → Variablen*; ein neuer Wert kommt ins Theme und gilt damit auch in Obsidian.
+
+| Variable | Wert |
+| --- | --- |
+| `--blockquote-background-color` | `var(--background-modifier-hover)` = `rgba(42, 78, 108, 0.10)` |
+| `--blockquote-border-color` | `var(--text-accent)` = `#1463A3` |
+| `--blockquote-border-thickness` | `3px` |
+| `--blockquote-color` | `var(--text-normal)` = `#333333` |
+| `--blockquote-font-style` | `normal` |
+| `--bold-color` | `var(--h1-color)` = `#17171A` |
+| `--checklist-done-color` | `var(--text-muted)` = `#5F5F5F` |
+| `--file-line-width` | `700px` |
+| `--footnote-size` | `0.875em` |
+| `--h1-letter-spacing` | `-0.011em` |
+| `--h1-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h1-size` | `2.25em` |
+| `--h1-weight` | `600` |
+| `--h2-letter-spacing` | `-0.011em` |
+| `--h2-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h2-size` | `1.75em` |
+| `--h2-weight` | `600` |
+| `--h3-letter-spacing` | `-0.011em` |
+| `--h3-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h3-size` | `1.4em` |
+| `--h3-weight` | `600` |
+| `--h4-letter-spacing` | `-0.011em` |
+| `--h4-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h4-size` | `1.15em` |
+| `--h4-weight` | `600` |
+| `--h5-letter-spacing` | `0.06em` |
+| `--h5-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h5-size` | `1em` |
+| `--h5-weight` | `700` |
+| `--h6-letter-spacing` | `0.08em` |
+| `--h6-line-height` | `var(--line-height-tight)` = `1.25` |
+| `--h6-size` | `0.875em` |
+| `--h6-weight` | `700` |
+| `--heading-spacing` | `2.5rem` |
+| `--hr-color` | `var(--background-modifier-border)` = `#DDDDDD` |
+| `--hr-thickness` | `1px` |
+| `--line-height-normal` | `1.6` |
+| `--line-height-tight` | `1.25` |
+| `--link-decoration` | `underline` |
+| `--link-decoration-hover` | `underline` |
+| `--link-decoration-thickness` | `1px` |
+| `--link-external-decoration` | `underline` |
+| `--link-external-decoration-hover` | `underline` |
+| `--link-unresolved-color` | `var(--text-muted)` = `#5F5F5F` |
+| `--link-unresolved-decoration-color` | `currentColor` |
+| `--link-unresolved-decoration-style` | `dotted` |
+| `--link-unresolved-opacity` | `0.5` |
+| `--link-weight` | `600` |
+| `--list-indent` | `var(--size-4-6)` |
+| `--list-marker-color` | `var(--text-muted)` = `#5F5F5F` |
+| `--list-spacing` | `var(--size-4-1)` |
+| `--p-spacing` | `1.5rem` |
+
+*Diese Tabellen sind erzeugt: Sie werden aus den Stylesheets und dem Theme gelesen, nicht von Hand gepflegt.*
 <!-- QuartzControl:variables:end -->

@@ -17,16 +17,16 @@ choose which of them to take over.
 | Part | What it carries | In this template |
 | --- | --- | --- |
 | Colours & fonts | the nine colour roles for light and dark, the three font roles, where fonts are loaded from | filled — [[en/6-adapting/02-colours-and-contrast\|6.2]], [[en/6-adapting/03-typefaces\|6.3]] |
-| [[en/7-reference/01-glossary#CSS and SCSS\|CSS]] variables | your own values for variables, separately for light and dark | 70 variables — [[en/6-adapting/04-variables\|6.4]] |
-| Custom CSS | `custom.scss` and all your own [[en/7-reference/01-glossary#Stylesheet\|stylesheets]] with their load order | 30 stylesheets — [[en/5-design/index\|chapter 5]] |
-| Font files | the font files you brought along and their `@font-face` rules | four files, 157 KB — [[en/6-adapting/03-typefaces\|6.3]] |
+| [[en/7-reference/01-glossary#CSS and SCSS\|CSS]] variables | your own values for variables, separately for light and dark | 61 variables — [[en/6-adapting/04-variables\|6.4]] |
+| Custom CSS | `custom.scss` and all your own [[en/7-reference/01-glossary#Stylesheet\|stylesheets]] with their load order | 13 stylesheets — [[en/5-design/index\|chapter 5]] |
+| Font files | the font files you brought along and their `@font-face` rules | three files, 105 KB — [[en/6-adapting/03-typefaces\|6.3]] |
 | Static files | everything under `quartz/static/` except the fonts: logos, images, text snippets | two snippets — [[en/5-design/05-layout-boxes/the-instances\|The instances]] |
 | Layout | which component appears where, per page type, and the [[en/7-reference/01-glossary#Breakpoint\|breakpoints]] | filled — [[en/1-getting-started/04-how-a-page-is-built\|1.4]] |
 | Custom [[en/7-reference/01-glossary#Frame\|frames]] | page grids you built yourself; registered anew in the target, not copied | four — [[en/6-adapting/05-page-grids\|6.5]] |
 | [[en/7-reference/01-glossary#Plugin\|Plugins]] | all plugin entries with options, order and position | filled, among them seven [[en/7-reference/01-glossary#Layout box\|layout boxes]] — [[en/5-design/05-layout-boxes/index\|5.5]] |
 | Translations | texts changed in Quartz's language files | filled, with one limitation (below) |
 | Theme presets | saved combinations of colours and typefaces | two: light and dark |
-| Community theme | an installed theme with its settings | empty — this template is the theme itself |
+| Theme | the project's theme with its settings, one of your own with its folder | “QuartzHub Basis” — the look of the note, for Obsidian too |
 | Content | the notes themselves | empty — the content lives in the [[en/7-reference/01-glossary#Vault\|vault]] |
 
 The import shows beforehand which parts the package contains and what in the project is replaced
@@ -35,7 +35,7 @@ by them, and takes a [[en/7-reference/01-glossary#Snapshot|snapshot]] — a back
 ## What travels and what does not
 
 Of a project's *files* a package carries everything under `quartz/styles/` (custom CSS) and
-everything under `quartz/static/` — the font files in a part of their own, logos, images and
+everything under `quartz/static/`, plus the folder of a theme of your own — the font files in a part of their own, logos, images and
 snippet files in the part *Static files*.
 
 That the latter exists is new: until 2026-09-06 everything except the fonts stayed behind, and a

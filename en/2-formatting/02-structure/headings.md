@@ -47,6 +47,6 @@ The deepest level, smaller and muted.
 **Out of the box** Quartz sets all six levels in the same typeface with falling size, and the space
 sits above and below.
 
-**In this template** the space sits above only, the font size follows a named scale
-(`--tpl-text-3xl` down to `--tpl-text-sm`), and the two deepest levels change the means rather than
+**In this template** the larger space sits above, the font size follows a named scale in the
+theme (`--h1-size` down to `--h6-size`), and the two deepest levels change the means rather than
 the size. More on that: [[en/5-design/03-in-the-content/body-text|Body text]].

@@ -157,7 +157,7 @@ You can also write HTML directly into a note. →
 ### Contrast
 
 The ratio of brightness between text and ground, written as 4.5:1. WCAG demands at least 4.5:1
-for normal text, 3:1 for large type. This template measures 93 pairs on every run. →
+for normal text, 3:1 for large type. In this template 93 pairs are measured. →
 [[en/6-adapting/02-colours-and-contrast|6.2 – Colours and contrast]]
 
 ### Layout

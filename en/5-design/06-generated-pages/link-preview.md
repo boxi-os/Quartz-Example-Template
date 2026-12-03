@@ -35,19 +35,19 @@ These 13 variables are read by the section `page-popover` in `pages.scss`. They 
 
 | Variable | Value | also applies to |
 | --- | --- | --- |
-| `--darkgray` | `#333333` · dark `#DDDDDD` | 18 other components |
-| `--light` | `#FCFCFA` · dark `#16171A` | 14 other components |
+| `--darkgray` | `#333333` · dark `#DDDDDD` | 16 other components |
+| `--light` | `#FCFCFA` · dark `#16171A` | 11 other components |
 | `--tpl-radius-lg` | `14px` | 3 other components |
-| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 11 other components |
-| `--tpl-rule-width` | `1px` | 25 other components |
+| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 12 other components |
+| `--tpl-rule-width` | `1px` | 23 other components |
 | `--tpl-shadow` | `0 6px 24px rgba(23, 23, 26, 0.10)` · dark `0 6px 24px rgba(0, 0, 0, 0.55)` | 5 other components |
-| `--tpl-space-2xs` | `0.25rem` | 16 other components |
-| `--tpl-space-lg` | `1.5rem` | 12 other components |
-| `--tpl-space-md` | `1rem` | 18 other components |
+| `--tpl-space-2xs` | `0.25rem` | 14 other components |
+| `--tpl-space-lg` | `1.5rem` | 11 other components |
+| `--tpl-space-md` | `1rem` | 16 other components |
 | `--tpl-space-sm` | `0.75rem` | 10 other components |
-| `--tpl-space-xs` | `0.5rem` | 20 other components |
-| `--tpl-text-lg` | `1.15rem` | Search, 6.4 – Variables |
-| `--tpl-text-sm` | `0.875rem` | 20 other components |
+| `--tpl-space-xs` | `0.5rem` | 17 other components |
+| `--tpl-text-lg` | `1.15rem` | Search |
+| `--tpl-text-sm` | `0.875rem` | 18 other components |
 
 *This table is generated: it is read out of the stylesheets rather than kept by hand.*
 <!-- QuartzControl:variables:end -->

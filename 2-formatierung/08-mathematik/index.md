@@ -22,9 +22,9 @@ Diese 3 Variablen liest der Abschnitt `body-math` in `content.scss`. Ändern las
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |
-| `--darkgray` | `#333333` · dunkel `#DDDDDD` | 18 weitere Komponenten |
-| `--tpl-space-2xs` | `0.25rem` | 16 weitere Komponenten |
-| `--tpl-space-lg` | `1.5rem` | 12 weitere Komponenten |
+| `--darkgray` | `#333333` · dunkel `#DDDDDD` | 16 weitere Komponenten |
+| `--tpl-space-2xs` | `0.25rem` | 14 weitere Komponenten |
+| `--tpl-space-lg` | `1.5rem` | 11 weitere Komponenten |
 
 *Diese Tabelle ist erzeugt: Sie wird aus den Stylesheets gelesen, nicht von Hand gepflegt.*
 <!-- QuartzControl:variables:end -->

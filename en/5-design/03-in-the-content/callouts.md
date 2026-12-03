@@ -27,9 +27,9 @@ threshold:
 
 ## In this template
 
-All thirteen are set anew, **once per mode**, and are measured twice on every run: against the page
-ground and against their own tinted surface. The hue is kept — blue stays blue — so that the type
-is still recognisable by its colour.
+All thirteen are set anew, **once per mode**, and measured twice: against the page ground and
+against their own tinted surface. The tightest value is 4.68 : 1 (`info` in light mode). The hue is
+kept — blue stays blue — so that the type is still recognisable by its colour.
 
 Plus three structural decisions:
 
@@ -38,47 +38,50 @@ Plus three structural decisions:
   type colour.
 - **Nested callouts** give up their frame and keep only the bar.
 
-The check reads the colours **from the [[en/7-reference/01-glossary#Stylesheet|stylesheet]]**, not from a copy in the configuration. A value
-changed here is measured here.
+Colours, bar and surface come from the theme “QuartzHub Basis”, in Obsidian's names: `--callout-tip`
+belongs to `tip`, `--callout-default` to `note`, `--callout-summary` to `abstract`,
+`--callout-fail` to `failure` and `--callout-error` to `danger`. With the same theme in the
+[[en/7-reference/01-glossary#Vault|vault]], callouts look the same in Obsidian. The [[en/7-reference/01-glossary#Stylesheet|stylesheet]] `callouts.scss` only holds what exists
+on the website alone: the folding.
 
 <!-- QuartzControl:variables:start -->
 ## Which variables apply here
 
-These 31 variables are read by the section `body-callouts` in `callouts.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
+These 5 variables are read by the section `body-callouts` in `callouts.scss`. They can be changed in QuartzHub under *Styles → Variables* — without a line of CSS.
 
 | Variable | Value | also applies to |
 | --- | --- | --- |
-| `--bg` | set in the stylesheet (`callouts.scss`) | only here |
-| `--border` | set in the stylesheet (`callouts.scss`) | only here |
-| `--callout-tint` | set in the stylesheet (`callouts.scss`) | only here |
-| `--color` | — | only here |
-| `--darkgray` | `#333333` · dark `#DDDDDD` | 18 other components |
-| `--headerFont` | `"Noto Sans", system-ui, "Segoe UI", Robot…` | 15 other components |
+| `--callout-color` | — | only here |
 | `--icon-chevron` | set in the stylesheet (`foundation.scss`) | 6.4 – Variables |
-| `--light` | `#FCFCFA` · dark `#16171A` | 14 other components |
-| `--tpl-accent-bar` | `3px` | 6 other components |
-| `--tpl-callout-abstract` | `#0369A1` · dark `#67C7EF` | only here |
-| `--tpl-callout-bug` | `#A21D62` · dark `#FF9BC8` | only here |
-| `--tpl-callout-danger` | `#B02020` · dark `#FF9C93` | only here |
-| `--tpl-callout-example` | `#6D28D9` · dark `#C3A6F7` | only here |
-| `--tpl-callout-failure` | `#B02020` · dark `#FF9C93` | only here |
-| `--tpl-callout-info` | `#0E7490` · dark `#5AC8DE` | only here |
-| `--tpl-callout-note` | `#1D4ED8` · dark `#93B8FF` | only here |
-| `--tpl-callout-question` | `#8A5A00` · dark `#E8C25E` | only here |
-| `--tpl-callout-quote` | `var(--secondary)` = `#1463A3` | only here |
-| `--tpl-callout-success` | `#136B34` · dark `#6DD68F` | only here |
-| `--tpl-callout-tip` | `#0F766E` · dark `#5AD3BC` | only here |
-| `--tpl-callout-todo` | `#0E7490` · dark `#5AC8DE` | only here |
-| `--tpl-callout-warning` | `#9A4B06` · dark `#F0A868` | only here |
-| `--tpl-focus-offset` | `2px` | The explorer, 6.4 – Variables |
-| `--tpl-focus-width` | `2px` | The explorer, 6.4 – Variables |
+| `--tpl-focus-offset` | `2px` | 3 other components |
+| `--tpl-focus-width` | `2px` | 3 other components |
 | `--tpl-motion` | `150ms ease` | 13 other components |
-| `--tpl-radius-md` | `8px` | 17 other components |
-| `--tpl-radius-sm` | `4px` | 10 other components |
-| `--tpl-rule-width` | `1px` | 25 other components |
-| `--tpl-space-lg` | `1.5rem` | 12 other components |
-| `--tpl-space-md` | `1rem` | 18 other components |
-| `--tpl-space-xs` | `0.5rem` | 20 other components |
 
-*This table is generated: it is read out of the stylesheets rather than kept by hand.*
+These 21 variables are set by the theme “QuartzHub Basis”, in Obsidian's names. They too are under *Styles → Variables*; a new value goes into the theme and so applies in Obsidian as well.
+
+| Variable | Value |
+| --- | --- |
+| `--callout-blend-mode` | `normal` |
+| `--callout-bug` | `#A21D62` · dark `#FF9BC8` |
+| `--callout-content-padding` | `0 var(--size-4-4) var(--size-4-2)` |
+| `--callout-default` | `#1D4ED8` · dark `#93B8FF` |
+| `--callout-error` | `#B02020` · dark `#FF9C93` |
+| `--callout-example` | `#6D28D9` · dark `#C3A6F7` |
+| `--callout-fail` | `#B02020` · dark `#FF9C93` |
+| `--callout-important` | `#0E7490` · dark `#5AC8DE` |
+| `--callout-info` | `#0E7490` · dark `#5AC8DE` |
+| `--callout-padding` | `var(--size-4-2) var(--size-4-4)` |
+| `--callout-question` | `#8A5A00` · dark `#E8C25E` |
+| `--callout-quote` | `var(--text-accent)` = `#1463A3` |
+| `--callout-radius` | `var(--radius-m)` |
+| `--callout-success` | `#136B34` · dark `#6DD68F` |
+| `--callout-summary` | `#0369A1` · dark `#67C7EF` |
+| `--callout-tip` | `#0F766E` · dark `#5AD3BC` |
+| `--callout-title-padding` | `var(--size-4-2) var(--size-4-4)` |
+| `--callout-title-weight` | `600` |
+| `--callout-todo` | `#0E7490` · dark `#5AC8DE` |
+| `--callout-warning` | `#9A4B06` · dark `#F0A868` |
+| `--qh-callout-tint` | `8%` · dark `12%` |
+
+*These tables are generated: they are read out of the stylesheets and the theme rather than kept by hand.*
 <!-- QuartzControl:variables:end -->

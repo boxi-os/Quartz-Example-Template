@@ -40,19 +40,19 @@ könnte. Was das für Tablet und Smartphone heißt, steht unter [[6-anpassen/05-
 ### 2. Farben sind gemessen
 
 [[7-nachschlagen/01-glossar#Kontrast|Kontrast]] ist das Helligkeitsverhältnis zwischen Text und Grund. Die Richtlinie für barrierefreie
-Websites, [[7-nachschlagen/01-glossar#WCAG|WCAG]], verlangt für normalen Text mindestens 4,5:1. Diese Vorlage misst bei jedem Lauf
-93 Farbpaare in hell und dunkel — jede Text-auf-Grund-Kombination, die dreizehn Callout-Farben,
-die Farben des Code-Syntaxthemas — und bricht ab, wenn eines darunter liegt. Quartz' eigene Farben
+Websites, [[7-nachschlagen/01-glossar#WCAG|WCAG]], verlangt für normalen Text mindestens 4,5:1. In dieser Vorlage sind
+93 Farbpaare in hell und dunkel gemessen — jede Text-auf-Grund-Kombination, die dreizehn Callout-Farben,
+die Farben des Code-Syntaxthemas —, und keines liegt darunter. Quartz' eigene Farben
 bestehen diese Prüfung nicht: von seinen dreizehn Callout-Typen scheitern elf im hellen Modus.
 Deshalb sind sie hier neu gesetzt. Mehr unter [[6-anpassen/02-farben-und-kontrast|6.2 – Farben und Kontrast]].
 
 ### 3. Kein Stylesheet setzt eine Farbe oder ein Maß selbst
 
-Farben und Maße stehen in 70 Variablen, nicht in den Stylesheets. Das ist keine Kosmetik: Nach dem
+Farben und Maße stehen in Variablen, nicht in den Stylesheets: 61 eigene für alles um die Notiz herum,
+Obsidians Variablen im Theme „QuartzHub Basis“ für die Notiz selbst. Das ist keine Kosmetik: Nach dem
 Import bleiben Variablen in QuartzHub unter *Stile → Variablen* bearbeitbar; ein Wert, der in einer
 Stylesheet-Datei steht, nicht. Was trotzdem als Zahl in einer Datei steht, ist benannt und
-begründet — die Callout- und Syntaxfarben, weil sie einen Status bedeuten und keine Palette sind;
-die Haarlinien; und die Umbruchbreiten, weil eine [[7-nachschlagen/01-glossar#Media-Query|Media-Query]] keine Variable lesen kann. Mehr unter
+begründet — die Haarlinien; die wenigen Farben, an deren Stelle keine Variable stehen kann; und die Umbruchbreiten, weil eine [[7-nachschlagen/01-glossar#Media-Query|Media-Query]] keine Variable lesen kann. Mehr unter
 [[6-anpassen/04-variablen|6.4 – Variablen]].
 
 ## Was die Vorlage nicht enthält

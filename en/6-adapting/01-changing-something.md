@@ -12,18 +12,25 @@ more often than you would think.
 
 ## 1 · A variable
 
-**The normal case.** 70 variables carry every colour and every measure of this template; not a line
-of CSS is needed for them. In QuartzHub under *Styles → Variables*, separated into light and dark.
+**The normal case.** Variables carry nearly every colour and measure of this template; not a line of
+CSS is needed for them. In QuartzHub under *Styles → Variables*, separated into light and dark. There
+are two kinds: 61 of our own (`--tpl-…`) for everything around the note, and Obsidian's variables
+(`--callout-tip`, `--h2-size`) for the note itself. The latter stand in the theme “QuartzHub Basis”,
+and QuartzHub writes a new value there.
 
 Which variable applies where stands at the bottom of every page in [[en/5-design/index|chapter 5]] — including the
-column that says what else moves with it. Touching `--tpl-space-md` moves the whole site;
+column that says what else moves with it. Touching `--tpl-space-md` moves everything around the note;
 `--tpl-fade` moves two soft edges.
 
 ## 2 · A rule in an existing stylesheet
 
-When a variable is not enough because it is not the value but the shape: the twelve stylesheets sit
+When a variable is not enough because it is not the value but the shape: the thirteen stylesheets sit
 under *Styles → Custom CSS*, **in sections by component**. Which file and which section a component
 stands in is said by the table at the bottom of its page.
+
+What the note itself looks like is not in them but in the theme: `themes/QuartzHub Basis/theme.css`
+in the project folder. QuartzHub only writes into its marked blocks there, everything else is yours
+to change.
 
 That changes the template itself. Importing a template package again can overwrite it — for a
 change meant to last, the third way is the safer one.
@@ -47,8 +54,8 @@ With [[en/7-reference/01-glossary#Mermaid|Mermaid]] none of the three ways works
 six more, hard-wired in Quartz's script). Everything else Mermaid colours itself — and writes as a
 `<style>` carrying that SVG's own id into the graphic, an ID selector no class rule can beat.
 
-That is why the `body-mermaid` section of `content.scss` holds 129 `!important` — and why your own
-rule needs one too. For comparison: all the other sections together hold 21, each with its reason
+That is why the `body-mermaid` section of `content.scss` holds 133 `!important` — and why your own
+rule needs one too. For comparison: all the other sections together hold 17, each with its reason
 beside it.
 
 ## What not to touch

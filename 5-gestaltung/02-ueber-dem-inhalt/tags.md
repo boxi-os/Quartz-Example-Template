@@ -40,18 +40,18 @@ Diese 12 Variablen liest der Abschnitt `meta-tag-list` in `components-note.scss`
 
 | Variable | Wert | gilt außerdem für |
 | --- | --- | --- |
-| `--font-interface` | `var(--bodyFont)` = `"Noto Sans", system-ui, "Segoe UI", Robot…` | 3 weitere Komponenten |
+| `--font-interface` | `var(--bodyFont)` = `"Noto Sans", system-ui, "Segoe UI", Robot…` | 4 weitere Komponenten |
 | `--icon-tag` | im Stylesheet gesetzt (`foundation.scss`) | Ordner- und Tag-Seiten |
 | `--tag-background` | — | nur hier |
 | `--tag-background-hover` | — | nur hier |
 | `--tag-color` | — | nur hier |
 | `--tpl-motion` | `150ms ease` | 13 weitere Komponenten |
-| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 11 weitere Komponenten |
-| `--tpl-rule-width` | `1px` | 25 weitere Komponenten |
-| `--tpl-space-2xs` | `0.25rem` | 16 weitere Komponenten |
-| `--tpl-space-xs` | `0.5rem` | 20 weitere Komponenten |
+| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 12 weitere Komponenten |
+| `--tpl-rule-width` | `1px` | 23 weitere Komponenten |
+| `--tpl-space-2xs` | `0.25rem` | 14 weitere Komponenten |
+| `--tpl-space-xs` | `0.5rem` | 17 weitere Komponenten |
 | `--tpl-text-xs` | `0.78rem` | 10 weitere Komponenten |
-| `--tpl-underline-offset` | `0.18em` | 6 weitere Komponenten |
+| `--tpl-underline-offset` | `0.18em` | 5 weitere Komponenten |
 
 *Diese Tabelle ist erzeugt: Sie wird aus den Stylesheets gelesen, nicht von Hand gepflegt.*
 <!-- QuartzControl:variables:end -->

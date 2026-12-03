@@ -48,6 +48,6 @@ Die tiefste Ebene, kleiner und gedämpft.
 **Von Haus aus** setzt Quartz alle sechs Ebenen in derselben Schrift mit fallender Größe, die
 Abstände liegen ober- und unterhalb.
 
-**In dieser Vorlage** liegt der Abstand nur oben, die Schriftgröße folgt einer benannten Skala
-(`--tpl-text-3xl` bis `--tpl-text-sm`), und die beiden tiefsten Ebenen wechseln das Mittel statt
+**In dieser Vorlage** liegt der größere Abstand oben, die Schriftgröße folgt einer benannten Skala im
+Theme (`--h1-size` bis `--h6-size`), und die beiden tiefsten Ebenen wechseln das Mittel statt
 die Größe. Mehr dazu: [[5-gestaltung/03-im-inhalt/fliesstext|Fließtext]].

@@ -26,9 +26,14 @@ stylesheet of this component reads, with their value and a note on what else mov
 These tables are generated, not kept by hand; they cannot disagree with the stylesheets.
 
 A **stylesheet** is the file in which the look is described — in the language [[en/7-reference/01-glossary#CSS and SCSS|CSS]], here in its
-extension [[en/7-reference/01-glossary#CSS and SCSS|SCSS]]. This template has twelve of them — one for the layout, one for the content, one for the callouts, one per kind of component and one per plugin of its own — and every page here names
+extension [[en/7-reference/01-glossary#CSS and SCSS|SCSS]]. This template has thirteen of them — one for the layout, one for the content, one for the callouts, one per kind of component and one per plugin of its own — and every page here names
 the section its component stands in. They can be changed in QuartzHub under *Styles → Custom CSS*; when that is necessary and
 when a variable is enough stands in [[en/6-adapting/01-changing-something|6.1 – Changing something]].
+
+What the note itself looks like — headings, lists, tables, code, callouts — is said by the **theme**
+“QuartzHub Basis” in the project's `themes/` folder. It has the format of an Obsidian theme; with it in
+the [[en/7-reference/01-glossary#Vault|vault]], a note looks in Obsidian as it does on the website. Its variables stand on the pages in
+[[en/5-design/03-in-the-content/index|5.3 – In the content]].
 
 ## The sections
 
@@ -50,5 +55,5 @@ typefaces, variables, page grids, [[en/7-reference/01-glossary#Accessibility|acc
 
 1. **The width decides the grid** — the [[en/7-reference/01-glossary#Frame|frame]], in one place, not the paragraph on top of it.
 2. **Colours are measured.** 93 pairs, all above the [[en/7-reference/01-glossary#WCAG|WCAG]] threshold, in both modes.
-3. **Colour and measure do not stand in the stylesheets** but in 70 variables that stay editable
+3. **Colour and measure do not stand in the stylesheets** but in variables that stay editable
    in QuartzHub. What does stand there literally is named and justified.

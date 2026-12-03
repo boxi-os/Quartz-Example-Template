@@ -39,18 +39,18 @@ These 12 variables are read by the section `meta-tag-list` in `components-note.s
 
 | Variable | Value | also applies to |
 | --- | --- | --- |
-| `--font-interface` | `var(--bodyFont)` = `"Noto Sans", system-ui, "Segoe UI", Robot…` | 3 other components |
+| `--font-interface` | `var(--bodyFont)` = `"Noto Sans", system-ui, "Segoe UI", Robot…` | 4 other components |
 | `--icon-tag` | set in the stylesheet (`foundation.scss`) | Folder and tag pages |
 | `--tag-background` | — | only here |
 | `--tag-background-hover` | — | only here |
 | `--tag-color` | — | only here |
 | `--tpl-motion` | `150ms ease` | 13 other components |
-| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 11 other components |
-| `--tpl-rule-width` | `1px` | 25 other components |
-| `--tpl-space-2xs` | `0.25rem` | 16 other components |
-| `--tpl-space-xs` | `0.5rem` | 20 other components |
+| `--tpl-rule-control` | `color-mix(in srgb, var(--gray) 70%, var(-…` | 12 other components |
+| `--tpl-rule-width` | `1px` | 23 other components |
+| `--tpl-space-2xs` | `0.25rem` | 14 other components |
+| `--tpl-space-xs` | `0.5rem` | 17 other components |
 | `--tpl-text-xs` | `0.78rem` | 10 other components |
-| `--tpl-underline-offset` | `0.18em` | 6 other components |
+| `--tpl-underline-offset` | `0.18em` | 5 other components |
 
 *This table is generated: it is read out of the stylesheets rather than kept by hand.*
 <!-- QuartzControl:variables:end -->

@@ -57,7 +57,7 @@ and `quote` get through. In dark mode the picture nearly inverts: four fail ther
 one of them (2.81:1). The red of `danger`, `failure` and `bug` fails in **both** modes, at 4.20 and
 4.16:1.
 
-**In this template** all thirteen are set anew, once per mode, and measured on every run: against
+**In this template** all thirteen are set anew, once per mode, and measured: against
 the page ground *and* against the [[en/7-reference/01-glossary#Callout|callout]]'s own tinted surface. The hue is kept — blue stays blue —
 so that the type is still recognisable by its colour.
 
