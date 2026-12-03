@@ -27,7 +27,7 @@ choose which of them to take over.
 | Translations | texts changed in Quartz's language files | filled, with one limitation (below) |
 | Theme presets | saved combinations of colours and typefaces | two: light and dark |
 | Theme | the project's theme with its settings, one of your own with its folder | “QuartzHub Basis” — the look of the note, for Obsidian too |
-| Content | the notes themselves | empty — the content lives in the [[en/7-reference/01-glossary#Vault\|vault]] |
+| Notes | the notes themselves | this handbook, 303 files — can be deselected when applying |
 
 The import shows beforehand which parts the package contains and what in the project is replaced
 by them, and takes a [[en/7-reference/01-glossary#Snapshot|snapshot]] — a backup you can return to.
@@ -55,9 +55,9 @@ box — “About this handbook” — shows the other way. If its file should be
 not an error: the plugin logs a warning and renders nothing; in the [[en/7-reference/01-glossary#Dev server|dev server]] a dashed
 placeholder with the expected path appears.
 
-**The content** does not travel — on purpose. A template is a design; your own notes come from
-your own vault. The part *Content* exists for the rare case of a template that explains itself;
-this one does that through the vault.
+**The notes** do not travel with most templates. A template is a design; your own notes come from your
+own [[en/7-reference/01-glossary#Vault|vault]]. The part *Notes* exists for a template that explains itself, and this one does. Whoever
+only wants the design deselects it when applying.
 
 ## One known limitation
 

@@ -52,14 +52,14 @@ Farben und Maße stehen in Variablen, nicht in den Stylesheets: 61 eigene für a
 Obsidians Variablen im Theme „QuartzHub Basis“ für die Notiz selbst. Das ist keine Kosmetik: Nach dem
 Import bleiben Variablen in QuartzHub unter *Stile → Variablen* bearbeitbar; ein Wert, der in einer
 Stylesheet-Datei steht, nicht. Was trotzdem als Zahl in einer Datei steht, ist benannt und
-begründet — die Haarlinien; die wenigen Farben, an deren Stelle keine Variable stehen kann; und die Umbruchbreiten, weil eine [[7-nachschlagen/01-glossar#Media-Query|Media-Query]] keine Variable lesen kann. Mehr unter
+begründet — die Haarlinien; die wenigen Farben, an deren Stelle keine Variable stehen kann;
+und die Umbruchbreiten, weil eine [[7-nachschlagen/01-glossar#Media-Query|Media-Query]] keine Variable lesen kann. Mehr unter
 [[6-anpassen/04-variablen|6.4 – Variablen]].
 
-## Was die Vorlage nicht enthält
+## Was du übernimmst und was nicht
 
-**Keinen Inhalt.** Die Notizen dieser Website reisen nicht mit der Vorlage; sie liegen in einem
-eigenen Obsidian-Vault. Wer die Vorlage importiert, bekommt die Gestaltung und schreibt seine
-eigenen Seiten hinein.
+**Dieses Handbuch nur, wenn du willst.** Die Notizen dieser Website liegen im Paket, als eigener Baustein.
+Wer ihn beim Anwenden abwählt, bekommt die Gestaltung und schreibt seine eigenen Seiten hinein.
 
 **Keine fremde Konfiguration.** Ein Vorlagenpaket trägt die Gestaltung — Stylesheets, Schriften,
 Bilder, Schnipsel, Plugin-Einträge — und lässt alles stehen, was ein Projekt für sich entschieden

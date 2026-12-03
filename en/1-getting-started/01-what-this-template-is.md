@@ -54,11 +54,10 @@ a stylesheet file does not. What does stand as a number in a file is named and j
 hairlines; the few colours in whose place no variable can stand; and the [[en/7-reference/01-glossary#Breakpoint|breakpoints]], because a [[en/7-reference/01-glossary#Media query|media query]] cannot read a variable. More under
 [[en/6-adapting/04-variables|6.4 – Variables]].
 
-## What the template does not contain
+## What you take over and what not
 
-**No content.** The notes of this site do not travel with the template; they live in an Obsidian
-[[en/7-reference/01-glossary#Vault|vault]] of their own. Whoever imports the template gets the design and writes their own pages into
-it.
+**This handbook only if you want it.** The notes of this site are in the package, as a part of their own.
+Whoever deselects it when applying the template gets the design and writes their own pages into it.
 
 **No configuration of somebody else's.** A template package carries the design — stylesheets,
 typefaces, images, snippets, plugin entries — and leaves standing everything a project has decided

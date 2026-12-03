@@ -27,7 +27,7 @@ was ein Projekt ausmacht. Beim Anwenden wählt man aus, welche davon man überni
 | Übersetzungen | Texte, die in Quartz' Sprachdateien geändert wurden | gefüllt, mit einer Einschränkung (unten) |
 | Theme-Presets | gespeicherte Zusammenstellungen von Farben und Schriften | zwei: hell und dunkel |
 | Theme | das Theme des Projekts mit seinen Einstellungen, ein eigenes samt Ordner | „QuartzHub Basis“ — das Aussehen der Notiz, auch für Obsidian |
-| Inhalt | die Notizen selbst | leer — der Inhalt liegt im [[7-nachschlagen/01-glossar#Vault\|Vault]] |
+| Notizen | die Notizen selbst | dieses Handbuch, 303 Dateien — beim Anwenden abwählbar |
 
 Der Import zeigt vorher, welche Bausteine das Paket enthält und was im Projekt dadurch ersetzt
 wird, und legt einen [[7-nachschlagen/01-glossar#Snapshot|Snapshot]] an — eine Sicherung, zu der man zurückkehren kann.
@@ -56,9 +56,9 @@ eine `file:`-Box — „Über dieses Handbuch“ — zeigt den anderen Weg. Fehl
 ist das kein Fehler: Das Plugin protokolliert eine Warnung und rendert nichts; im [[7-nachschlagen/01-glossar#Dev-Server|Dev-Server]]
 erscheint ein gestrichelter Platzhalter mit dem erwarteten Pfad.
 
-**Der Inhalt** reist nicht mit — mit Absicht. Eine Vorlage ist eine Gestaltung; die eigenen
-Notizen kommen aus dem eigenen Vault. Den Baustein *Inhalt* gibt es für den seltenen Fall einer
-Vorlage, die sich selbst erklärt; diese hier tut das über den Vault.
+**Die Notizen** reisen bei den meisten Vorlagen nicht mit. Eine Vorlage ist eine Gestaltung; die eigenen
+Notizen kommen aus dem eigenen [[7-nachschlagen/01-glossar#Vault|Vault]]. Den Baustein *Notizen* gibt es für eine Vorlage, die sich selbst
+erklärt, und diese hier tut das. Wer nur die Gestaltung will, wählt ihn beim Anwenden ab.
 
 ## Eine bekannte Einschränkung
 
