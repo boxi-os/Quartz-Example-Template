@@ -1,0 +1,1 @@
+(function(){(()=>{const t="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css";if([...document.head.querySelectorAll('link[rel="stylesheet"]')].some(n=>n.getAttribute("href")===t))return;const e=document.createElement("link");e.rel="stylesheet",e.href=t,e.setAttribute("data-persist",""),document.head.appendChild(e)})()})();
